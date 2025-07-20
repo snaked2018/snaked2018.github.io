@@ -20,7 +20,7 @@ const cards = [
 	{
 		title: 'where-i-work',
 		content: [
-			"Currently based in the Philippines 🇵🇭, I work remotely with clients from around the world.",
+			"Currently based in the Philippines, I work remotely with clients from around the world.",
 			"I'm available for remote collaborations worldwide and experienced in managing projects across various industries, ensuring clear communication, timely delivery, and scalable results.",
 		],
 		width: 440,
