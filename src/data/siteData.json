@@ -83,12 +83,12 @@
   },
   "navigation": {
     "main": [
-      { "name": "Home", "path": "/" },
-      { "name": "About", "path": "/about" },
-      { "name": "Experience", "path": "/experience" },
-      { "name": "Skill", "path": "/skill" },
-      { "name": "Projects", "path": "/projects" },
-      { "name": "Contact", "path": "/contact" }
+      { "name": "Home", "path": "/#home" },
+      { "name": "About", "path": "/#about" },
+      { "name": "Experience", "path": "/#experience" },
+      { "name": "Skill", "path": "/#skill" },
+      { "name": "Projects", "path": "/#projects" },
+      { "name": "Contact", "path": "/#contact" }
     ]
   },
   "services": [
@@ -98,12 +98,12 @@
     { "name": "SEO Optimization", "path": "/services#digital-strategy" }
   ],
   "projects": {
-    "title": "Showcase Projects",
-    "description": "Explore some of my featured brands and clients. Hover to zoom in and see details.",
+    "title": "Dig into my universe",
+    "description": "",
     "line1": [
       { "src": "/logos/safetydirect.png", "alt": "Safety Direct" },
-      { "src": "/logos/sunnies-face.png", "alt": "Sunnies Face" },
-      { "src": "/logos/sunnies-studios.png", "alt": "Sunnies Studios" },
+      { "src": "/showcase-thumbnail/sunniesface.jpg", "alt": "Sunnies Face" },
+      { "src": "/showcase-thumbnail/sunniesstudios.webp", "alt": "Sunnies Studios" },
       { "src": "/logos/worklocker.webp", "alt": "WorkLocker" },
       { "src": "/logos/workstitch.webp", "alt": "WorkStitch" },
       { "src": "/logos/wwp.png", "alt": "Work Wear Pro" }
@@ -113,14 +113,14 @@
       { "src": "/showcase-thumbnail/gnn.jpeg", "alt": "Goodnight Natural" },
       { "src": "/showcase-thumbnail/lemonjelly.webp", "alt": "Lemon Jelly" },
       { "src": "/showcase-thumbnail/phillabor.webp", "alt": "Phil Labor" },
-      { "src": "/logos/podvapes.png", "alt": "PodVapes" }
+      { "src": "/showcase-thumbnail/podvapes.jpg", "alt": "PodVapes" }
     ],
     "details": [
       {
         "src": "/logos/gnn.png",
         "title": "Goodnight Natural",
         "summary": "A Shopify store for Goodnight Natural, specializing in natural sleep products. The site features a clean design, easy navigation, and a focus on product quality. It includes custom Liquid templates, optimized for performance and user experience.",
-        "stacks": ["Shopify Liquid", "Javascript", "Vanilla CSS", "Swiper JS"],
+        "stacks": ["Shopify", "Liquid", "Javascript", "Vanilla CSS", "Swiper JS"],
         "preview": "/previews/gnnpreview.png",
         "blur": false,
         "fullpreview": "/showcase/gnn.webp",
@@ -132,21 +132,21 @@
         "src": "/logos/boc.png",
         "title": "Bliss Oral Care",
         "summary": "Bliss Oral Care is a Shopify store offering premium oral care products. The site features a modern design with a focus on user experience, including custom Liquid templates and optimized performance. It highlights product benefits and includes a blog section for oral care tips.",
-        "stacks": ["Shopify Liquid", "Javascript", "Vanilla CSS", "Swiper JS"],
+        "stacks": ["Shopify", "Liquid", "Javascript", "Vanilla CSS", "Swiper JS"],
         "preview": "/previews/bocpreview.webp",
-        "blur": false,
+        "blur": true,
         "fullpreview": "/showcase/boc2.webp",
         "mobilePreview": "/showcase/bocmobile.webp",
         "website": "https://blissoralcare.com.au",
-        "themeColor": "#0A4C4B"
+        "themeColor": "#006368"
       },
       {
         "src": "/logos/lemonjelly.png",
         "title": "Lemon Jelly",
         "summary": "Lemon Jelly is a Shopify store for a footwear brand, featuring a vibrant and playful design. The site includes custom Liquid templates, optimized for performance and user experience. It showcases the brand's unique lemon scented shoes with a focus on sustainability and style. Advanced filtering options allow users to easily find products by size, color, and style.",
-        "stacks": ["Shopify Liquid", "Javascript", "Vanilla CSS"],
+        "stacks": ["Shopify Plus", "Liquid", "Javascript", "Vanilla CSS"],
         "preview": "/previews/lemonjelly.webp",
-        "blur": false,
+        "blur": true,
         "fullpreview": "/showcase/lemonjelly.webp",
         "mobilePreview": "/showcase/lemonjellymobile.png",
         "website": "https://lemonjellyusa.com",
@@ -155,14 +155,50 @@
       {
         "src": "/logos/phillabor.png",
         "title": "Phil Labor",
-        "summary": "Phil Labor is a wordpress site for business outsource services. The site features a clean and professional design, highlighting the company's services and expertise. It includes custom WordPress themes, optimized for performance and user experience. This site showcases the company's commitment to quality and customer satisfaction, with a focus on providing comprehensive outsourcing solutions.",
+        "summary": "Phil Labor is a WordPress-based website developed for a company specializing in business outsourcing services. As the developer, I was responsible for designing and building a clean, professional, and responsive site that effectively communicates the company's offerings and value proposition. The project included custom WordPress theme modifications, SEO optimization, contact form integration, and performance enhancements to ensure fast load times and user-friendly navigation across all devices.",
         "stacks": ["Wordpress", "Javascript", "Bootstrap CSS"],
         "preview": "/previews/phillabor.jpg",
         "blur": true,
         "fullpreview": "/showcase/phillabor.webp",
         "mobilePreview": "/showcase/phillabor.webp",
         "website": "https://phillabor.com",
-        "themeColor": "#483c8c"
+        "themeColor": "#000"
+      },
+      {
+        "src": "/logos/podvapes.png",
+        "title": "PodVapes",
+        "summary": "As a key developer for PodVapes, one of Australia's leading pod vape brands, I played a central role in building and maintaining a high-performing Shopify storefront that supported the business through rapid growth to over 500,000+ customers. My work involved custom theme development, front-end optimization, third-party app integrations, and UX enhancements to improve conversion rates and customer retention.\nThough the business ceased operations in 2023 due to changes in Australian vaping regulations, the project stands as a strong example of scalable eCommerce development and performance-driven design in a highly competitive industry.",
+        "stacks": ["Liquid", "Shopify Plus", "Javascript", "Vanilla CSS", "PHP"],
+        "preview": "/previews/podvapes.jpg",
+        "blur": true,
+        "fullpreview": "/showcase/podvapes.webp",
+        "mobilePreview": "/showcase/podvapes.webp",
+        "website": "https://podvapes.com",
+        "themeColor": "#006368"
+      },
+      {
+        "src": "/logos/sunnies-face.png",
+        "title": "Sunnies Face",
+        "summary": "Sunnies Face is a modern skincare and beauty brand, and I contributed to the development and optimization of its eCommerce website. The project focused on delivering a clean, editorial-style design that highlights product visuals and enhances the customer journey. My role involved customizing the front-end UI, ensuring mobile responsiveness, and implementing smooth navigation and product filtering. I also worked on performance improvements, SEO best practices, and integrating third-party tools to support marketing and analytics.",
+        "stacks": ["Liquid","Shopify Plus", "Javascript", "Vanilla CSS"],
+        "preview": "/previews/sunniesface.jpg",
+        "blur": false,
+        "fullpreview": "/showcase/sunniesface.png",
+        "mobilePreview": "/showcase/sunniesfacemobile.png",
+        "website": "https://sunniesface.com",
+        "themeColor": "#E58A96"
+      },
+      {
+        "src": "/logos/sunnies-studios.png",
+        "title": "Sunnies Studios",
+        "summary": "Sunnies Studios is the largest eyewear brand in the Philippines, with 60+ stores nationwide and a flagship in SM Mall of Asia. As a senior developer, I helped scale their Shopify platform by integrating fulfillment systems, managing large order volumes via webhooks, and co-developing the Sunnies Flask Customizer as an interactive tool for personalizing products. I also implemented on their API's like virtual try-on , prescription workflows, wishlist, checkout extension and advanced filtering to enhance both the user experience and operational efficiency. This is definitely one of my major projects that showcases my ability to handle complex eCommerce challenges and deliver high-quality solutions.",
+        "stacks": ["Liquid","Shopify Plus", "Javascript", "Vanilla CSS"],
+        "preview": "/previews/sunniesstudios.webp",
+        "blur": false,
+        "fullpreview": "/showcase/sunniesstudios.jpg",
+        "mobilePreview": "/showcase/sunniesstudiosmobile.jpg",
+        "website": "https://sunniesstudios.com",
+        "themeColor": "#6D90B1"
       }
     ]
   }

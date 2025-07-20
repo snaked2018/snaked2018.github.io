@@ -164,7 +164,7 @@ function ProjectModal({ project, onClose }) {
           src={project.preview}
           alt={project.title + " Preview"}
           fill
-          className={`object-cover opacity-50 ${project.blur ? 'grayscale blur-[10px]' : ''} hover:grayscale-0 hover:blur-0 transition-all duration-500`}
+          className={`object-cover opacity-50 ${project.blur ? 'grayscale blur-[3px]' : ''} hover:grayscale-0 hover:blur-0 transition-all duration-500`}
           priority
           style={{ zIndex: 1 }}
         />
@@ -176,18 +176,18 @@ function ProjectModal({ project, onClose }) {
         ></div>
         <div className="relative z-20 w-full max-w-[1440px] mx-auto px-6 md:px-8 flex flex-col bg-transparent">
           {/* Project content remains the same */}
-          <h2 className="text-4xl md:text-5xl font-bold text-white my-12 tracking-tight">
+          <h2 className="text-4xl md:text-5xl font-bold text-white my-12 tracking-tight text-shadow">
             <span className="inline-block relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-white/30">
               {project.title}
             </span>
           </h2>
           
-          <p className="text-base text-[#FFF] mb-8 max-w-2xl leading-relaxed">
+          <p className="text-base text-[#FFF] mb-8 max-w-2xl leading-relaxed text-shadow-sm">
             {project.summary}
           </p>
           
           <div className="mb-8">
-            <h3 className="font-semibold text-white text-lg mb-3 flex items-center">
+            <h3 className="font-semibold text-white text-lg mb-3 flex items-center text-shadow-sm">
               <span className="inline-block w-1.5 h-5 bg-white/80 mr-2 rounded-sm"></span>
               Technologies Used
             </h3>
@@ -195,7 +195,7 @@ function ProjectModal({ project, onClose }) {
               {project.stacks.map((stack, idx) => (
                 <span 
                   key={stack + idx} 
-                  className="px-3 py-1 bg-white/10 backdrop-blur-sm text-white/90 rounded-md text-sm border border-white/10"
+                  className="px-3 py-1 bg-white/10 backdrop-blur-sm text-white/90 rounded-md text-sm border border-white/10 text-shadow-sm"
                 >
                   {stack}
                 </span>
@@ -239,7 +239,6 @@ function ProjectModal({ project, onClose }) {
               className="flex flex-col items-center gap-2 transition-opacity hover:opacity-80"
               aria-label="Scroll for more details"
             >
-              <span className="text-white/60 text-sm font-medium tracking-wide mb-1">View Preview</span>
               <div className="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center animate-bounce bg-black/30 backdrop-blur-md shadow-lg">
                 <svg 
                   xmlns="http://www.w3.org/2000/svg" 
@@ -264,7 +263,7 @@ function ProjectModal({ project, onClose }) {
               <div className="mt-8 flex items-center gap-3 bg-black/20 backdrop-blur-md px-4 py-2 rounded-full border border-white/10">
                 <button 
                   onClick={() => setViewMode('desktop')}
-                  className={`px-3 py-1 rounded-md text-sm transition-all ${
+                  className={`px-3 py-1 rounded-full text-sm transition-all ${
                     viewMode === 'desktop' 
                       ? 'bg-white text-black font-medium' 
                       : 'text-white/70 hover:text-white'
@@ -274,7 +273,7 @@ function ProjectModal({ project, onClose }) {
                 </button>
                 <button 
                   onClick={() => setViewMode('mobile')}
-                  className={`px-3 py-1 rounded-md text-sm transition-all ${
+                  className={`px-3 py-1 rounded-full text-sm transition-all ${
                     viewMode === 'mobile' 
                       ? 'bg-white text-black font-medium' 
                       : 'text-white/70 hover:text-white'
@@ -330,7 +329,7 @@ export default function ProjectSection() {
   };
 
   return (
-    <section className="relative py-24 px-2 md:px-8">
+    <section id="projects" className="relative py-24 px-2 md:px-8">
       <div className="mb-12 text-center px-4">
         <h2 className="text-4xl font-bold text-white mb-3">
           {siteData.projects.title}

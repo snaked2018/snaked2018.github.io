@@ -40,7 +40,7 @@ export default function ExperienceSection() {
     // Render for mobile: horizontal carousel card, logo inside card, no bullets
     if (isMobile) {
         return (
-            <section className="relative pt-16 px-2 lg:px-8">
+            <section id='experience' className="relative pt-16 px-2 lg:px-8">
                 <div className="mb-8 text-center px-4">
                     <h1 className="text-3xl font-bold text-white mb-2">Experience</h1>
                     <p className="text-base text-[#b8b8b8] text-center mb-10 max-w-xl mx-auto">
@@ -100,7 +100,7 @@ export default function ExperienceSection() {
             <div className="mb-12 text-center px-4">
                 <h1 className="text-4xl lg:text-5xl font-bold text-white mb-3">Experience</h1>
                 <p className="text-base text-[#b8b8b8] text-center mb-10 max-w-xl mx-auto">
-                    Scroll through my timeline. The center slot highlights each experience, with the logo aligned and the bullet reacting as you scroll.
+                    Scroll through my timeline.
                 </p>
             </div>
             <div

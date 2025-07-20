@@ -69,7 +69,7 @@ export default function SkillSection() {
     }
 
     return (
-      <section className="relative pt-16 px-2 overflow-hidden">
+      <section id='skill' className="relative pt-16 px-2 overflow-hidden">
         <div className="max-w-3xl mx-auto relative z-20">
           <h2 className="text-3xl font-bold text-white mb-6 text-center tracking-tight">
             {siteData.personal.profession.title}

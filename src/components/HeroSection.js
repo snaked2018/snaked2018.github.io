@@ -65,7 +65,7 @@ export default function HeroSection() {
   const formattedTime = `${timeElapsed.years} years, ${timeElapsed.days} days, ${String(timeElapsed.minutes).padStart(2, '')} minutes and ${String(timeElapsed.seconds).padStart(2, '0')} seconds.`;
 
   return (
-    <section className="relative pt-12 pb-16 md:pt-5 md:pb-0 overflow-hidden">
+    <section id='home' className="relative pt-12 pb-16 md:pt-5 md:pb-0 overflow-hidden">
       <div className="max-w-[1440px] mx-auto px-4 md:px-8 lg:px-16 flex flex-col md:flex-row items-center">
         {/* Image First on Mobile, Second on Desktop */}
         <div className="w-full md:w-1/2 md:order-2 flex justify-center mb-8 md:mb-0 md:mt-0 z-10 relative">

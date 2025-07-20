@@ -158,7 +158,7 @@ export default function AboutMeDraggable() {
     const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
 
     return (
-        <section className="relative py-24 overflow-x-hidden">
+        <section id="about" className="relative py-24 overflow-x-hidden">
             <div className="max-w-[1100px] mx-auto relative h-[800px] flex flex-col md:block">
                 {/* Title and subcopy */}
                 <div className="mb-12 text-center px-4">
