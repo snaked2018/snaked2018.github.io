@@ -56,7 +56,7 @@ export default function ExperienceSection() {
                                 width: '80vw',
                                 minWidth: '80vw',
                                 maxWidth: '90vw',
-                                height: '420px',
+                                height: '600px',
                                 scrollSnapAlign: 'center',
                                 display: 'flex',
                                 flexDirection: 'column',
@@ -153,7 +153,7 @@ export default function ExperienceSection() {
                                             key={exp.title + i}
                                             className="absolute left-0 right-0 top-1/2 -translate-y-1/2 rounded-xl scale-[1.05] shadow-xl text-[#b8b8b8] z-20 border border-[#454545] bg-nav-gradient"
                                             style={{
-                                                minHeight: '220px',
+                                                minHeight: '300px',
                                                 height: 'auto',
                                                 margin: '0 auto',
                                                 display: 'flex',
