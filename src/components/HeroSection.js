@@ -61,7 +61,6 @@ export default function HeroSection() {
     };
   }, [personal.startDate]);
 
-  // Format the time string in the format "7years 198days xxminutes and xxseconds"
   const formattedTime = `${timeElapsed.years} years, ${timeElapsed.days} days, ${String(timeElapsed.minutes).padStart(2, '')} minutes and ${String(timeElapsed.seconds).padStart(2, '0')} seconds.`;
 
   return (
@@ -102,12 +101,12 @@ export default function HeroSection() {
           
           <div className="flex flex-col md:flex-row gap-3 md:gap-4">
             <p className="text-gray-300 mb-3 text-center md:text-left">
-              {personal.profession.skills}
+              {personal.profession.subcopy}
             </p>
           </div>
           
           <p className="text-gray-300 mb-6 md:mb-8 text-center md:text-left">
-            I have been working with eCommerce industry for{" "}
+            I have been working in this industry for{" "}
             {isLoading ? (
               <span className="ml-2 inline-block w-[260px] md:w-[320px] h-4 bg-gray-300 animate-pulse rounded"></span>
             ) : (
