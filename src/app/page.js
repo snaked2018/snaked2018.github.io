@@ -6,10 +6,13 @@ import Footer from "@/components/Footer";
 import ExperienceSection from "@/components/ExperienceSection";
 import SkillSection from "@/components/SkillSection";
 import ProjectSection from "@/components/ProjectSection";
+import ContactSection from "@/components/ContactSection";
+import CustomCursor from "@/components/CustomCursor";
 
 export default function Home() {
   return (
     <div className="min-h-screen">
+      <CustomCursor />
       <Header />
       <main>
         <HeroSection />
@@ -18,6 +21,7 @@ export default function Home() {
         <ExperienceSection />
         <SkillSection />
         <ProjectSection />
+        <ContactSection />
       </main>
       <Footer />
     </div>

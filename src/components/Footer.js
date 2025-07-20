@@ -71,7 +71,7 @@ export default function Footer() {
                         </ul>
 
                         {/* Newsletter Signup */}
-                        <div className="mt-8 p-4 bg-[#111] rounded-md border border-[#333] md:bg-transparent md:p-0 md:border-0 md:rounded-none">
+                        {/* <div className="mt-8 p-4 bg-[#111] rounded-md border border-[#333] md:bg-transparent md:p-0 md:border-0 md:rounded-none">
                             <h3 className="font-bold text-lg mb-3">Join our newsletter</h3>
                             <form className="flex flex-col md:flex-row items-center md:items-start gap-3 md:gap-2">
                                 <input
@@ -87,7 +87,7 @@ export default function Footer() {
                                     Subscribe
                                 </button>
                             </form>
-                        </div>
+                        </div> */}
                     </div>
                 </div>
             </div>

@@ -25,6 +25,45 @@ export default function Header() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  const handleSmoothScroll = (e, id) => {
+    e.preventDefault();
+    setIsMenuOpen(false);
+    
+    const element = document.getElementById(id);
+    if (element) {
+      const headerHeight = document.querySelector('header')?.offsetHeight || 0;
+      
+      const elementRect = element.getBoundingClientRect();
+      const absoluteElementTop = elementRect.top + window.pageYOffset;
+      const targetPosition = absoluteElementTop - headerHeight;
+      
+      const startPosition = window.pageYOffset;
+      const distance = targetPosition - startPosition;
+      
+      // Animation 
+      const duration = 1000; // ms
+      let startTime = null;
+      
+      function animation(currentTime) {
+        if (startTime === null) startTime = currentTime;
+        const timeElapsed = currentTime - startTime;
+        const progress = Math.min(timeElapsed / duration, 1);
+        
+        const easing = progress < 0.5
+          ? 4 * progress * progress * progress
+          : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+        
+        window.scrollTo(0, startPosition + distance * easing);
+        
+        if (timeElapsed < duration) {
+          requestAnimationFrame(animation);
+        }
+      }
+      
+      requestAnimationFrame(animation);
+    }
+  };
+
   return (
     <header className={`py-6 px-4 md:px-8 lg:px-16 text-white ${isScrolled ? 'md:fixed md:top-0 md:left-0 md:w-full md:z-50' : 'relative'} transition-all duration-300`}>
       <div className="max-w-7xl mx-auto">

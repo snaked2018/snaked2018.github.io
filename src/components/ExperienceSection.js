@@ -96,7 +96,7 @@ export default function ExperienceSection() {
     }
 
     return (
-        <section className="relative py-24 px-2 lg:px-8">
+        <section id='experience' className="relative py-24 px-2 lg:px-8">
             <div className="mb-12 text-center px-4">
                 <h1 className="text-4xl lg:text-5xl font-bold text-white mb-3">Experience</h1>
                 <p className="text-base text-[#b8b8b8] text-center mb-10 max-w-xl mx-auto">
@@ -154,7 +154,7 @@ export default function ExperienceSection() {
                                             className="absolute left-0 right-0 top-1/2 -translate-y-1/2 rounded-xl scale-[1.05] shadow-xl text-[#b8b8b8] z-20 border border-[#454545] bg-nav-gradient"
                                             style={{
                                                 minHeight: '220px',
-                                                height: '220px',
+                                                height: 'auto',
                                                 margin: '0 auto',
                                                 display: 'flex',
                                                 flexDirection: 'column',

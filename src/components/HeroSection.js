@@ -93,7 +93,7 @@ export default function HeroSection() {
           <h1 className="text-5xl md:text-6xl font-bold leading-tight text-white mb-4 md:mb-6 text-center md:text-left">
             I&apos;m a Developer<br />
             And Designer Based<br />
-            In {personal.location}
+            In the {personal.location}
           </h1>
           
           <p className="text-gray-300 mb-4 md:mb-6 max-w-lg text-center md:text-left mx-auto md:mx-0">
@@ -107,7 +107,7 @@ export default function HeroSection() {
           </div>
           
           <p className="text-gray-300 mb-6 md:mb-8 text-center md:text-left">
-            I have been working with web applications for{" "}
+            I have been working with eCommerce industry for{" "}
             {isLoading ? (
               <span className="ml-2 inline-block w-[260px] md:w-[320px] h-4 bg-gray-300 animate-pulse rounded"></span>
             ) : (

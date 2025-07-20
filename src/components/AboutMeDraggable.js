@@ -8,38 +8,39 @@ const cards = [
 	{
 		title: 'about-me',
 		content: [
-			"Hi, I'm Ron Reciproco, a freelance Full-stack Developer!",
-			"My focus is on creative development; my skills are a meeting point between creativity and technical proficiency.",
+			"Hi, I'm Ron Reciproco — a freelance Shopify Developer with a passion for building creative, high-performing eCommerce experiences!",
+			"My work sits at the intersection of design and technology, blending technical expertise with a strong eye for detail and interactivity.",
 			"I integrate complex but smooth animations and interactions into my projects to present information in an engaging way.",
-			"I strive to deliver projects that are visually compelling and technically outstanding.",
-			"My favorite technologies are based on the MERNstack paradigm, focusing on web-application development.",
-			"Though my current focus is on Shopify development, I also have experience with WordPress and other CMS platforms.",
+			"I strive to deliver projects that require detailed attention, especially in areas like SEO. I use trusted tools to identify effective keywords and optimize content for stronger organic reach and search visibility.",
+			"My preferred technologies follow the MERN stack approach, with a focus on scalable, modern web application development.",
+			"While Shopify is my current core specialty where I develop custom storefronts and advanced integrations, I also have hands-on experience with WordPress, allowing me to adapt to a wide range of project needs and business goals.",
 		],
-		width: 620,
+		width: 720,
 	},
 	{
 		title: 'where-i-work',
 		content: [
 			"Currently based in the Philippines 🇵🇭, I work remotely with clients from around the world.",
-			"Available for remote collaborations worldwide.",
+			"I'm available for remote collaborations worldwide and experienced in managing projects across various industries, ensuring clear communication, timely delivery, and scalable results.",
 		],
-		width: 340,
+		width: 440,
 	},
 	{
 		title: 'collaborations',
 		content: [
-			"My ideal collaborations are with web agencies and digital design studios.",
-			"I also work with independent professionals such as designers or other developers.",
-			"I achieve my best results in partnerships based on mutual understanding and close collaboration.",
+			"I collaborate best with web agencies and in-house companies that value clean development.",
+			"I also partner with independent professionals, designers, developers, and marketers to bring well-rounded application projects to life.",
+			"The most successful outcomes come from partnerships built on mutual respect, transparent communication, and close collaboration throughout the process.",
+			"I'm comfortable joining projects at any stage whether it's from the ground up or stepping in to improve or complete existing work.",
+			"My priority is always to contribute value, align with project goals, and help deliver work that exceeds client expectations.",
 		],
-		width: 420,
+		width: 720,
 	},
 	{
 		title: 'me-online',
 		content: [
 			"linkedin ↗",
-			"instagram ↗",
-			"twitter ↗",
+			"upwork ↗",
 			"github ↗",
 		],
 		width: 300,
@@ -54,10 +55,10 @@ const cards = [
 // Bento grid positions for desktop
 const bentoPositions = [
 	{ top: 150, left: 0 }, // about-me card
-    { top: 170, left: 680 }, // where-i-work card
-    { top: 550, left: 790 }, // collaborations card
-    { top: 640, left: 120 }, // me-online card
-	{ top: 420, left: 400 }, // portrait card center
+	{ top: 170, left: 780 }, // where-i-work card
+	{ top: 550, left: 790 }, // collaborations card
+	{ top: 730, left: 120 }, // me-online card
+	{ top: 420, left: 550 }, // portrait card center
 ];
 
 function DraggableCard({ title, content, image, index, draggable, width }) {
@@ -128,57 +129,57 @@ function DraggableCard({ title, content, image, index, draggable, width }) {
 				</div>
 			</div>
 			<div className="w-full h-[2px] bg-gradient-to-r from-[#FFF] via-[#FFF] to-transparent mb-6"></div>
-            {/* Card Content or Image */}
-            {image ? (
-                <div className="flex justify-center items-center">
-                    <div className="w-full h-[200px] rounded-xl overflow-hidden border border-[#333] relative">
-                        <Image
-                            src={image}
-                            alt="portrait"
-                            fill
-                            className="object-cover"
-                            sizes="(max-width: 768px) 90vw, 100vw"
-                            priority
-                        />
-                    </div>
-                </div>
-            ) : (
-                <ul className="list-decimal ml-5 text-base text-[#b8b8b8] space-y-2">
-                    {content.map((line, i) => (
-                        <li key={i}>{line}</li>
-                    ))}
-                </ul>
-            )}
-        </div>
+			{/* Card Content or Image */}
+			{image ? (
+				<div className="flex justify-center items-center">
+					<div className="w-full h-[200px] rounded-xl overflow-hidden border border-[#333] relative">
+						<Image
+							src={image}
+							alt="portrait"
+							fill
+							className="object-cover"
+							sizes="(max-width: 768px) 90vw, 100vw"
+							priority
+						/>
+					</div>
+				</div>
+			) : (
+				<ul className="list-decimal ml-5 text-base text-[#b8b8b8] space-y-2">
+					{content.map((line, i) => (
+						<li key={i}>{line}</li>
+					))}
+				</ul>
+			)}
+		</div>
 	);
 }
 
 export default function AboutMeDraggable() {
-    // Detect mobile
-    const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
+	// Detect mobile
+	const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
 
-    return (
-        <section id="about" className="relative py-24 overflow-x-hidden">
-            <div className="max-w-[1100px] mx-auto relative h-[800px] flex flex-col md:block">
-                {/* Title and subcopy */}
-                <div className="mb-12 text-center px-4">
-                    <h1 className="text-4xl md:text-5xl font-bold text-white mb-3">About Me</h1>
-                    <p className="text-base text-[#b8b8b8] text-center mb-10 max-w-xl mx-auto">
-                        Explore my background, skills, and links. On desktop, you can drag and move each card freely.
-                    </p>
-                </div>
-                {cards.map((card, idx) => (
-                    <DraggableCard
-                        key={card.title}
-                        {...card}
-                        index={idx}
-                        draggable={!isMobile}
-                        width={card.width}
-                    />
-                ))}
-            </div>
-            {/* Mobile stacking styles */}
-            <style jsx global>{`
+	return (
+		<section id="about" className="relative py-24 overflow-x-hidden">
+			<div className="max-w-[1440px] mx-auto relative h-[1000px] flex flex-col md:block">
+				{/* Title and subcopy */}
+				<div className="mb-12 text-center px-4">
+					<h1 className="text-4xl md:text-5xl font-bold text-white mb-3">About Me</h1>
+					<p className="text-base text-[#b8b8b8] text-center mb-10 max-w-xl mx-auto">
+						Get to know my background, experience, and the skills that drive my work. Feel free to explore and interact each card is draggable for a personalized experience.
+					</p>
+				</div>
+				{cards.map((card, idx) => (
+					<DraggableCard
+						key={card.title}
+						{...card}
+						index={idx}
+						draggable={!isMobile}
+						width={card.width}
+					/>
+				))}
+			</div>
+			{/* Mobile stacking styles */}
+			<style jsx global>{`
                 @media (max-width: 768px) {
                     .aboutme-draggable-card {
                         position: static !important;
@@ -191,6 +192,6 @@ export default function AboutMeDraggable() {
                     }
                 }
             `}</style>
-        </section>
-    );
+		</section>
+	);
 }

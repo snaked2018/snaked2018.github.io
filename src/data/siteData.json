@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Remix Digital | Ron Reciproco",
-    "description": "Portfolio website for Remix Digital, showcasing creative work and services by Ron Reciproco",
-    "keywords": ["portfolio", "web development", "digital design", "Ron Reciproco", "Remix Digital"]
+    "title": "Ron Reciproco | Web Developer & UI Designer Portfolio",
+    "description": "Explore the professional portfolio of Ron Reciproco—showcasing web development, eCommerce solutions, and creative digital work for brands and businesses.",
+    "keywords": ["Ron Reciproco", "web developer", "digital designer", "portfolio", "eCommerce development", "Shopify expert", "WordPress developer", "Remix Digital"]
   },
   "personal": {
     "name": "Ron Reciproco",
@@ -12,7 +12,7 @@
     "startDate": "2018-01-01T00:00:00",
     "profession": {
       "title": "Skills",
-      "skills": "My technical toolkit covers modern web development, e-commerce, and creative engineering. Here are the core technologies I use to deliver high-quality solutions.",
+      "skills": "These are the skills I’ve learned over the years covering both front-end and back-end development, eCommerce, and design tools I use to build modern websites and online stores.",
       "skillList": [
         "React.js",
         "Node.js",
@@ -29,50 +29,50 @@
       ]
     },
     "socialLinks": {
-      "upwork": "https://www.upwork.com/your-profile",
-      "facebook": "https://www.facebook.com/your-profile",
+      "upwork": "https://www.upwork.com/freelancers/~01be086b29f37be82a",
+      "facebook": "https://www.facebook.com",
       "github": "https://github.com/snaked2018",
-      "linkedin": "https://linkedin.com/in/your-profile"
+      "linkedin": "https://linkedin.com/in/ron-reciproco-363508268"
     },
     "about": {
-      "title": "About Me",
-      "description": "Explore my background, skills, and links. On desktop, you can drag and move each card freely."
+      "title": "My Journey",
+      "description": "Explore my career journey, how I started to become a professional Full-stack developer."
     },
     "experience": [
       {
-        "title": "Shopify Developer",
-        "company": "Umbra Digital Company",
-        "year": "2022",
-        "description": "Created and maintained high-performing e-commerce stores for Umbra Digital Company's clients. Specialized in custom themes and Liquid/JavaScript functionalities.",
-        "logo": "/logos/podvapes.png"
+        "title": "Shopify Developer | Full-stack | Freelancer",
+        "company": "--",
+        "year": "2025",
+        "description": "Worked on various client implementations, including custom Shopify theme development, feature integrations, and performance optimization to enhance user experience and drive conversions",
+        "logo": "logo.png"
       },
       {
         "title": "Sr. Shopify Developer",
-        "company": "PodVapes",
-        "year": "2023",
-        "description": "Led the advancement of PodVapes' e-commerce platform, integrating third-party services and optimizing user experience with Shopify APIs.",
-        "logo": "/logos/podvapes.png"
+        "company": "Sunnies Studios | Umbra Digital",
+        "year": "2024",
+        "description": "As a Senior Shopify Developer at Sunnies Studios, I played a key role in scaling their eCommerce platform to support over 60+ stores nationwide. My responsibilities included developing custom storefronts, integrating advanced features like virtual try-on and prescription workflows, and optimizing the site for high traffic and performance. I also collaborated with cross-functional teams to enhance user experience and streamline operations.",
+        "logo": "/logos/sunnies-studios.png"
       },
       {
         "title": "Frontend Developer",
-        "company": "Remix Digital",
+        "company": "Lemon Jelly",
         "year": "2021",
-        "description": "Worked on creative web projects, focusing on UI/UX and interactive animations for digital campaigns and client websites.",
+        "description": "Worked full-time as a Frontend Developer for Lemon Jelly, a leading Shopify Plus store, where I focused on building custom storefronts and delivering seamless user experiences. My role involved developing advanced Liquid and JavaScript functionalities, optimizing performance across devices, and collaborating closely with design and marketing teams to bring brand vision and functionality together. I also contributed to ongoing UX improvements, A/B testing, and feature rollouts that enhanced the overall customer journey and conversion rates.",
+        "logo": "/logos/lemonjelly.png"
+      },
+      {
+        "title": "Graphic Designer to Shopify Developer",
+        "company": "PodVapes",
+        "year": "2018",
+        "description": "Back in 2018, I began applying the skills I developed while managing my own Ragnarok Online server to transition into web development. I started as a Graphic Designer, creating visual assets for PodVapes, and quickly moved into Shopify development, where I honed my expertise in Liquid, JavaScript, and front-end technologies.",
         "logo": "/logos/podvapes.png"
       },
       {
-        "title": "Web Designer",
-        "company": "Pixel Studio",
-        "year": "2020",
-        "description": "Designed and developed visually compelling websites, collaborating closely with designers and developers to deliver high-quality results.",
-        "logo": "/logos/podvapes.png"
-      },
-      {
-        "title": "Junior Developer",
-        "company": "CodeLab",
-        "year": "2019",
-        "description": "Assisted in building web applications, learning best practices in coding, testing, and deployment in a fast-paced agency environment.",
-        "logo": "/logos/podvapes.png"
+        "title": "Pre-made Game Developer",
+        "company": "rAthena",
+        "year": "2010",
+        "description": "I once started as a Pre-made Server Developer, specializing in building and managing private Ragnarok Online servers for various clients. This role was a turning point in my career—it opened the door to the technical world and equipped me with foundational skills that continue to guide my professional path today.\n\nOperating my own business, I was responsible for the full lifecycle of server development, including game updates, patch note releases, web hosting, domain setup, and VPS management.",
+        "logo": "/logos/rathena.png"
       }
     ]
   },
@@ -101,12 +101,11 @@
     "title": "Dig into my universe",
     "description": "",
     "line1": [
-      { "src": "/logos/safetydirect.png", "alt": "Safety Direct" },
+      { "src": "/showcase-thumbnail/safetydirect.jpg", "alt": "Safety Direct" },
       { "src": "/showcase-thumbnail/sunniesface.jpg", "alt": "Sunnies Face" },
       { "src": "/showcase-thumbnail/sunniesstudios.webp", "alt": "Sunnies Studios" },
-      { "src": "/logos/worklocker.webp", "alt": "WorkLocker" },
-      { "src": "/logos/workstitch.webp", "alt": "WorkStitch" },
-      { "src": "/logos/wwp.png", "alt": "Work Wear Pro" }
+      { "src": "/showcase-thumbnail/worklocker.webp", "alt": "WorkLocker" },
+      { "src": "/showcase-thumbnail/workwearpro.jpg", "alt": "Work Wear Pro" }
     ],
     "line2": [
       { "src": "/showcase-thumbnail/boc.webp", "alt": "Bliss Oral Care" },
@@ -167,8 +166,8 @@
       {
         "src": "/logos/podvapes.png",
         "title": "PodVapes",
-        "summary": "As a key developer for PodVapes, one of Australia's leading pod vape brands, I played a central role in building and maintaining a high-performing Shopify storefront that supported the business through rapid growth to over 500,000+ customers. My work involved custom theme development, front-end optimization, third-party app integrations, and UX enhancements to improve conversion rates and customer retention.\nThough the business ceased operations in 2023 due to changes in Australian vaping regulations, the project stands as a strong example of scalable eCommerce development and performance-driven design in a highly competitive industry.",
-        "stacks": ["Liquid", "Shopify Plus", "Javascript", "Vanilla CSS", "PHP"],
+        "summary": "As a key developer for PodVapes, one of Australia's leading pod vape brands, I played a central role in building and maintaining a high-performing Shopify storefront that supported the business through rapid growth to over 500,000+ customers. My work involved custom theme development, front-end optimization, third-party app integrations, and UX enhancements to improve conversion rates and customer retention.\nThough the business ceased operations in 2023 due to changes in Australian vaping regulations, the project stands as a strong example performance-driven design in a highly competitive industry.",
+        "stacks": ["Shopify Plus", "Javascript", "Vanilla CSS", "PHP"],
         "preview": "/previews/podvapes.jpg",
         "blur": true,
         "fullpreview": "/showcase/podvapes.webp",
@@ -199,6 +198,42 @@
         "mobilePreview": "/showcase/sunniesstudiosmobile.jpg",
         "website": "https://sunniesstudios.com",
         "themeColor": "#6D90B1"
+      },
+      {
+        "src": "/logos/safetydirect.png",
+        "title": "Safety Direct",
+        "summary": "Safety Direct is an online store specializing in industrial safety products, featuring trusted brands like Maxisafe and Portwest. I integrated and customized a fully custom Shopify theme tailored to the brand's requirements, ensuring a seamless experience for both B2B and B2C customers. My work included implementing tiered pricing, bulk order functionality, enhanced product filtering, and optimized templates for technical products—delivering a responsive and user-friendly storefront suited for safety-conscious professionals and businesses.",
+        "stacks": ["Liquid","Shopify Plus", "Javascript", "Tailwind CSS"],
+        "preview": "/previews/safetydirect.jpg",
+        "blur": true,
+        "fullpreview": "/showcase/safetydirect.png",
+        "mobilePreview": "/showcase/safetydirectmobile.png",
+        "website": "https://safetydirect.com.au",
+        "themeColor": "#E8551A"
+      },
+      {
+        "src": "/logos/wwp.png",
+        "title": "Work Wear Pro",
+        "summary": "WorkWearPro is an online retailer specializing in durable and high-quality workwear products for various industries across the Australian market. As a developer on the project, I helped build and customize their Shopify store to reflect a clean, professional, and easy-to-navigate shopping experience. My contributions included theme customization, product categorization, mobile optimization, and the integration of features that support bulk ordering and industry-specific filters—ensuring the site met the needs of both individual tradespeople and businesses nationwide.",
+        "stacks": ["Liquid","Shopify Plus", "Javascript", "Tailwind CSS"],
+        "preview": "/previews/workwearpro.jpg",
+        "blur": true,
+        "fullpreview": "/showcase/workwearpro.png",
+        "mobilePreview": "/showcase/workwearpromobile.png",
+        "website": "https://workwearpro.com.au",
+        "themeColor": "#000"
+      },
+      {
+        "src": "/logos/worklocker.webp",
+        "title": "WorkLocker",
+        "summary": "Worklocker is an Australian-based online store offering a wide range of branded safety boots and work footwear. As a developer, I worked on building and customizing their Shopify store to create a strong, brand-focused user experience tailored for tradespeople and industrial workers. My role included custom theme development, advanced filtering by brand and features, mobile optimization, and integration of upsell functionalities—ensuring a smooth shopping experience for customers seeking reliable safety footwear from top industry brands.",
+        "stacks": ["Liquid","Shopify Plus", "Javascript", "SASS"],
+        "preview": "/previews/worklocker.jpg",
+        "blur": true,
+        "fullpreview": "/showcase/worklocker.png",
+        "mobilePreview": "/showcase/worklockermobile.png",
+        "website": "https://worklocker.com.au",
+        "themeColor": "#000"
       }
     ]
   }
