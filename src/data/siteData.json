@@ -101,13 +101,6 @@
     "title": "Showcase Projects",
     "description": "Explore some of my featured brands and clients. Hover to zoom in and see details.",
     "line1": [
-      { "src": "/logos/boc.png", "alt": "Bliss Oral Care" },
-      { "src": "/logos/gnn.png", "alt": "Goodnight Natural" },
-      { "src": "/logos/lemonjelly.png", "alt": "Lemon Jelly" },
-      { "src": "/logos/phillabor.png", "alt": "Phillabor" },
-      { "src": "/logos/podvapes.png", "alt": "PodVapes" }
-    ],
-    "line2": [
       { "src": "/logos/safetydirect.png", "alt": "Safety Direct" },
       { "src": "/logos/sunnies-face.png", "alt": "Sunnies Face" },
       { "src": "/logos/sunnies-studios.png", "alt": "Sunnies Studios" },
@@ -115,16 +108,61 @@
       { "src": "/logos/workstitch.webp", "alt": "WorkStitch" },
       { "src": "/logos/wwp.png", "alt": "Work Wear Pro" }
     ],
+    "line2": [
+      { "src": "/showcase-thumbnail/boc.webp", "alt": "Bliss Oral Care" },
+      { "src": "/showcase-thumbnail/gnn.jpeg", "alt": "Goodnight Natural" },
+      { "src": "/showcase-thumbnail/lemonjelly.webp", "alt": "Lemon Jelly" },
+      { "src": "/showcase-thumbnail/phillabor.webp", "alt": "Phil Labor" },
+      { "src": "/logos/podvapes.png", "alt": "PodVapes" }
+    ],
     "details": [
       {
         "src": "/logos/gnn.png",
         "title": "Goodnight Natural",
-        "summary": "Built a scalable content management system for GNN. Used Remix and TypeScript for robust routing and type safety.",
-        "stacks": ["Remix", "TypeScript", "MongoDB"],
+        "summary": "A Shopify store for Goodnight Natural, specializing in natural sleep products. The site features a clean design, easy navigation, and a focus on product quality. It includes custom Liquid templates, optimized for performance and user experience.",
+        "stacks": ["Shopify Liquid", "Javascript", "Vanilla CSS", "Swiper JS"],
         "preview": "/previews/gnnpreview.png",
-        "fullpreview": "/showcase/gnnfull.jpg",
+        "blur": false,
+        "fullpreview": "/showcase/gnn.webp",
+        "mobilePreview": "/showcase/gnnmobile.webp",
         "website": "https://goodnightnatural.com",
-        "themeColor": "#0E1B4D"
+        "themeColor": "#0E142B"
+      },
+      {
+        "src": "/logos/boc.png",
+        "title": "Bliss Oral Care",
+        "summary": "Bliss Oral Care is a Shopify store offering premium oral care products. The site features a modern design with a focus on user experience, including custom Liquid templates and optimized performance. It highlights product benefits and includes a blog section for oral care tips.",
+        "stacks": ["Shopify Liquid", "Javascript", "Vanilla CSS", "Swiper JS"],
+        "preview": "/previews/bocpreview.webp",
+        "blur": false,
+        "fullpreview": "/showcase/boc2.webp",
+        "mobilePreview": "/showcase/bocmobile.webp",
+        "website": "https://blissoralcare.com.au",
+        "themeColor": "#0A4C4B"
+      },
+      {
+        "src": "/logos/lemonjelly.png",
+        "title": "Lemon Jelly",
+        "summary": "Lemon Jelly is a Shopify store for a footwear brand, featuring a vibrant and playful design. The site includes custom Liquid templates, optimized for performance and user experience. It showcases the brand's unique lemon scented shoes with a focus on sustainability and style. Advanced filtering options allow users to easily find products by size, color, and style.",
+        "stacks": ["Shopify Liquid", "Javascript", "Vanilla CSS"],
+        "preview": "/previews/lemonjelly.webp",
+        "blur": false,
+        "fullpreview": "/showcase/lemonjelly.webp",
+        "mobilePreview": "/showcase/lemonjellymobile.png",
+        "website": "https://lemonjellyusa.com",
+        "themeColor": "#816F00"
+      },
+      {
+        "src": "/logos/phillabor.png",
+        "title": "Phil Labor",
+        "summary": "Phil Labor is a wordpress site for business outsource services. The site features a clean and professional design, highlighting the company's services and expertise. It includes custom WordPress themes, optimized for performance and user experience. This site showcases the company's commitment to quality and customer satisfaction, with a focus on providing comprehensive outsourcing solutions.",
+        "stacks": ["Wordpress", "Javascript", "Bootstrap CSS"],
+        "preview": "/previews/phillabor.jpg",
+        "blur": true,
+        "fullpreview": "/showcase/phillabor.webp",
+        "mobilePreview": "/showcase/phillabor.webp",
+        "website": "https://phillabor.com",
+        "themeColor": "#483c8c"
       }
     ]
   }
