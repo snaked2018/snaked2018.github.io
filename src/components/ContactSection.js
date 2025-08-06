@@ -265,7 +265,7 @@ export default function ContactSection() {
             </div>
             
             {/* Brand logo */}
-            <div className="hidden lg:flex justify-center items-center p-6">
+            {/* <div className="hidden lg:flex justify-center items-center p-6">
               <Image
                 src={business.logo}
                 alt={business.name}
@@ -273,7 +273,7 @@ export default function ContactSection() {
                 height={80}
                 className="w-[120px] h-[80px] object-contain opacity-60"
               />
-            </div>
+            </div> */}
           </div>
         </div>
       </div>
