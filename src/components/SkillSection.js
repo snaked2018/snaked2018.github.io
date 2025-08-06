@@ -102,7 +102,7 @@ export default function SkillSection() {
 
   // Desktop
   return (
-    <section id='skill' className="relative py-20 px-4 md:px-8 overflow-hidden">
+    <section id='skill' className="relative py-24 px-4 md:px-8 overflow-hidden">
       <div className="max-w-3xl mx-auto relative z-20">
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 text-center tracking-tight">
           {siteData.personal.profession.title}
