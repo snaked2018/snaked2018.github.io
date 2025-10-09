@@ -14,10 +14,10 @@ export default function LogoSlider() {
 
     const scroll = () => {
       if (!isHovered && slider) {
-        if (slider.scrollLeft >= (slider.scrollWidth - slider.clientWidth) * 0.99) {
+        if (slider.scrollLeft >= slider.scrollWidth / 2) {
           slider.scrollLeft = 0;
         } else {
-          slider.scrollLeft += 0.5;
+          slider.scrollLeft += 1;
         }
       }
       animationId = requestAnimationFrame(scroll);
@@ -78,10 +78,10 @@ export default function LogoSlider() {
           <div 
             className="border border-[#454545] rounded-xl bg-nav-gradient py-4 overflow-hidden relative"
           >
-            <div 
+            <div
               ref={sliderRef}
               className="flex items-center gap-16 overflow-x-auto scrollbar-hide"
-              style={{ scrollBehavior: 'smooth', WebkitOverflowScrolling: 'touch', scrollbarWidth: 'none', msOverflowStyle: 'none' }}
+              style={{ WebkitOverflowScrolling: 'touch', scrollbarWidth: 'none', msOverflowStyle: 'none' }}
             >
               {/* Double the logos for seamless infinite scroll */}
               {[...logos, ...logos].map((logo, index) => (
