@@ -116,7 +116,7 @@ export default function HeroSection() {
           
           <div className="flex flex-wrap justify-center md:justify-start items-center gap-3 md:gap-4 mt-4 md:mt-8 w-full">
             <Link 
-              href="/contact" 
+              href="#contact" 
               className="relative hover-silver-border flex items-center justify-center px-5 py-2.5 md:py-3 bg-nav-gradient border border-[#333] text-white text-sm font-medium rounded-full hover:bg-[#222] transition duration-300 mb-3 md:mb-0 w-[calc(50%-0.375rem)] md:w-auto overflow-hidden"
             >
               <span className="silver-border absolute inset-0 rounded-full silver-gradient blur-sm"></span>
