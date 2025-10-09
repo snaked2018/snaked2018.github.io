@@ -58,6 +58,7 @@ export default function LogoSlider() {
     { src: "/logos/worklocker.webp", alt: "Worklocker Logo", width: 150 },
     { src: "/logos/sunnies-studios.png", alt: "Sunnies Studios Logo", width: 180 },
     { src: "/logos/wwp.png", alt: "Work Wear Pro Logo", width: 150 },
+    { src: "/logos/umbra.png", alt: "Umbra Digital", width: 150 },
   ];
 
   return (
