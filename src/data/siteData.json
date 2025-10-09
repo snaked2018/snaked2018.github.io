@@ -84,7 +84,7 @@
   },
   "navigation": {
     "main": [
-      { "name": "Home", "path": "/#home" },
+      { "name": "Home", "path": "/" },
       { "name": "About", "path": "/#about" },
       { "name": "Experience", "path": "/#experience" },
       { "name": "Skill", "path": "/#skill" },
@@ -93,10 +93,10 @@
     ]
   },
   "services": [
-    { "name": "Web Development", "path": "/services#web-development" },
-    { "name": "Shopify Development", "path": "/services#mobile-development" },
-    { "name": "UX/UI Design", "path": "/services#ui-ux-design" },
-    { "name": "SEO Optimization", "path": "/services#digital-strategy" }
+    { "name": "Web Development", "path": "/services" },
+    { "name": "Shopify Development", "path": "/services" },
+    { "name": "UX/UI Design", "path": "/services" },
+    { "name": "SEO Optimization", "path": "/services" }
   ],
   "projects": {
     "title": "Dig into my universe",
