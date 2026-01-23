@@ -106,6 +106,7 @@
       { "src": "/showcase-thumbnail/sunniesface.jpg", "alt": "Sunnies Face" },
       { "src": "/showcase-thumbnail/sunniesstudios.webp", "alt": "Sunnies Studios" },
       { "src": "/showcase-thumbnail/worklocker.webp", "alt": "WorkLocker" },
+      { "src": "/showcase-thumbnail/workstitch.jpg", "alt": "WorkStitch" },
       { "src": "/showcase-thumbnail/workwearpro.jpg", "alt": "Work Wear Pro" }
     ],
     "line2": [
@@ -234,6 +235,18 @@
         "fullpreview": "/showcase/worklocker.png",
         "mobilePreview": "/showcase/worklockermobile.png",
         "website": "https://worklocker.com.au",
+        "themeColor": "#000"
+      },
+      {
+        "src": "/logos/workstitch.webp",
+        "title": "WorkStitch",
+        "summary": "Workstitch is an Australian-based online store offering a wide range of branded safety boots and work footwear. As a developer, I worked on building and customizing their Shopify store to create a strong, brand-focused user experience tailored for tradespeople and industrial workers. My role included custom theme development, advanced filtering by brand and features, mobile optimization, and integration of upsell functionalities—ensuring a smooth shopping experience for customers seeking reliable safety footwear from top industry brands.",
+        "stacks": ["Liquid","Shopify Plus", "Javascript", "SASS"],
+        "preview": "/previews/workstitchpreview.jpg",
+        "blur": true,
+        "fullpreview": "/showcase/workstitch.png",
+        "mobilePreview": "/showcase/workstitchmobile.png",
+        "website": "https://workstitch.com.au",
         "themeColor": "#000"
       }
     ]
