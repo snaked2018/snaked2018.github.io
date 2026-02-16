@@ -5,6 +5,7 @@ import AboutMeDraggable from "@/components/AboutMeDraggable";
 import Footer from "@/components/Footer";
 import ExperienceSection from "@/components/ExperienceSection";
 import SkillSection from "@/components/SkillSection";
+import WebAppProjects from "@/components/WebAppProjects";
 import ProjectSection from "@/components/ProjectSection";
 import ContactSection from "@/components/ContactSection";
 import CustomCursor from "@/components/CustomCursor";
@@ -12,14 +13,15 @@ import CustomCursor from "@/components/CustomCursor";
 export default function Home() {
   return (
     <div className="min-h-screen">
-      <CustomCursor />
+      {/* <CustomCursor /> */}
       <Header />
       <main>
         <HeroSection />
         <LogoSlider />
-        <AboutMeDraggable />
+        {/* <AboutMeDraggable /> Working Progress */}
         <ExperienceSection />
-        <SkillSection />
+        {/* <SkillSection /> */}
+        <WebAppProjects />
         <ProjectSection />
         <ContactSection />
       </main>

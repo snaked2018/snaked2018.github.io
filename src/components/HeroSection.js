@@ -91,8 +91,8 @@ export default function HeroSection() {
         <div className="w-full md:w-1/2 md:order-1 z-10">
           <h1 className="text-5xl md:text-6xl font-bold leading-tight text-white mb-4 md:mb-6 text-center md:text-left">
             I&apos;m a Developer<br />
-            And Designer Based<br />
-            In the {personal.location}
+            Based In The<br />
+            {personal.location}
           </h1>
           
           <p className="text-gray-300 mb-4 md:mb-6 max-w-lg text-center md:text-left mx-auto md:mx-0">

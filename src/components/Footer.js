@@ -27,7 +27,7 @@ export default function Footer() {
                     </div>
 
                     <div>
-                        <p className="text-sm text-gray-400">{currentYear} © - Made by <span className="font-bold">{personal.name}</span></p>
+                        <p className="text-sm text-gray-400">2023 - {currentYear} © - Made by <span className="font-bold">{personal.name}</span></p>
                         <p className="text-sm text-gray-400">All rights reserved</p>
                     </div>
                 </div>
