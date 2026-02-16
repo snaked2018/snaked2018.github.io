@@ -18,10 +18,10 @@ export default function Home() {
       <main>
         <HeroSection />
         <LogoSlider />
-        {/* <AboutMeDraggable /> Working Progress */}
+        <AboutMeDraggable />
         <ExperienceSection />
         {/* <SkillSection /> */}
-        <WebAppProjects />
+        {/* <WebAppProjects /> */}
         <ProjectSection />
         <ContactSection />
       </main>
