@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaArrowLeft, FaExternalLinkAlt, FaCheckCircle, FaUsers, FaChartLine, FaPlug, FaCogs } from "react-icons/fa";
 import { SiTailwindcss, SiPhp } from "react-icons/si";
+import GallerySnippet from "@/components/GallerySnippet";
 
 const features = [
   {
@@ -16,7 +17,8 @@ const features = [
       "Lead scoring system",
       "Automated lead assignment",
       "Follow-up reminders"
-    ]
+    ],
+    tags: ["lead", "sales", "pipeline", "automation", "CRM"]
   },
   {
     title: "Automated Workflows",
@@ -28,7 +30,8 @@ const features = [
       "Email automation",
       "Task creation triggers",
       "Custom automation rules"
-    ]
+    ],
+    tags: ["automation", "workflow", "trigger", "email", "tasks"]
   },
   {
     title: "Analytics Dashboard",
@@ -40,7 +43,8 @@ const features = [
       "Sales forecasting",
       "Team performance metrics",
       "Exportable reports"
-    ]
+    ],
+    tags: ["analytics", "dashboard", "reports", "KPI", "metrics"]
   },
   {
     title: "API Integration",
@@ -52,7 +56,33 @@ const features = [
       "Third-party app connections",
       "Data sync capabilities",
       "Custom integration development"
-    ]
+    ],
+    tags: ["API", "webhook", "integration", "sync", "REST"]
+  }
+];
+
+// Gallery images for CRM project
+const galleryImages = [
+  {
+    id: 1,
+    src: "/showcase-thumbnail/lemonjelly.webp",
+    alt: "CRM Dashboard",
+    featureIndex: 0,
+    tags: ["lead", "sales", "pipeline", "automation", "CRM", "analytics", "dashboard", "reports", "KPI", "metrics", "API", "webhook", "integration", "sync", "REST", "automation", "workflow", "trigger", "email", "tasks"]
+  },
+  {
+    id: 2,
+    src: "/showcase/lemonjelly.webp",
+    alt: "Lead Management",
+    featureIndex: 0,
+    tags: ["lead", "sales", "pipeline", "automation", "CRM"]
+  },
+  {
+    id: 3,
+    src: "/showcase/lemonjellymobile.png",
+    alt: "Mobile Interface",
+    featureIndex: 2,
+    tags: ["analytics", "dashboard", "mobile", "responsive"]
   }
 ];
 
@@ -98,7 +128,7 @@ export default function CrmPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0a0a]" />
         
         <div className="relative z-10 text-center px-4">
-          <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 p-4 shadow-2xl">
+          {/* <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 p-4 shadow-2xl">
             <Image
               src="/logos/lemonjelly.png"
               alt="CRM Logo"
@@ -106,7 +136,7 @@ export default function CrmPage() {
               height={80}
               className="object-contain"
             />
-          </div>
+          </div> */}
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight">
             Remix CRM
           </h1>
@@ -192,6 +222,15 @@ export default function CrmPage() {
           </div>
         </div>
       </div>
+
+      {/* Gallery Section */}
+      <GallerySnippet
+        title="Project Gallery"
+        subtitle="Click on the tags below to highlight related images"
+        features={features}
+        galleryImages={galleryImages}
+        accentColor="#22c55e"
+      />
 
       {/* Stats Section */}
       <div className="bg-green-500/10 border-y border-white/5 py-16">

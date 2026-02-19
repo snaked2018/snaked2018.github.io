@@ -5,6 +5,7 @@ import Link from "next/link";
 import { FaArrowLeft, FaExternalLinkAlt, FaCode, FaCheckCircle } from "react-icons/fa";
 import { SiShopify, SiTailwindcss } from "react-icons/si";
 import { FaJs, FaHtml5 } from "react-icons/fa";
+import GallerySnippet from "@/components/GallerySnippet";
 
 const features = [
   {
@@ -15,7 +16,8 @@ const features = [
       "Support for single vision, bifocal, and progressive lenses",
       "RX data capture and order processing",
       "Prescription verification system"
-    ]
+    ],
+    tags: ["prescription flow", "RX", "eyewear", "checkout", "mobile"]
   },
   {
     title: "Application Integration",
@@ -25,7 +27,8 @@ const features = [
       "Order sync with fulfillment centers",
       "Shipping provider APIs (FedEx, UPS, USPS)",
       "Real-time stock updates"
-    ]
+    ],
+    tags: ["API", "integration", "inventory", "shipping"]
   },
   {
     title: "Virtual Try-on",
@@ -35,7 +38,8 @@ const features = [
       "Real-time lens simulation",
       "Multiple frametry-on capability",
       "Social media sharing integration"
-    ]
+    ],
+    tags: ["AR", "virtual", "try-on", "face scan"]
   },
   {
     title: "Customise Your Flask",
@@ -45,7 +49,8 @@ const features = [
       "Custom engraving options",
       "Color and material selection",
       "Price calculator integration"
-    ]
+    ],
+    tags: ["customize", "preview", "engraving", "product"]
   },
   {
     title: "International Revamp",
@@ -55,12 +60,78 @@ const features = [
       "Localized content and translations",
       "Region-specific product catalogs",
       "International shipping calculations"
-    ]
+    ],
+    tags: ["international", "multi-currency", "localization", "global"]
   }
+];
+
+// Gallery images for each feature
+const galleryImages = [
+  {
+    id: 1,
+    src: "/gallery/1. Select your vision type.jpg",
+    alt: "Prescription Flow - Vision Type Selection",
+    featureIndex: 0,
+    tags: ["prescription flow",]
+  },
+  {
+    id: 2,
+    src: "/gallery/3. Single Vision - Sun + Screen - Past Rx 3.jpg",
+    alt: "Single Vision - Sun + Screen - Past Rx",
+    featureIndex: 0,
+    tags: ["prescription flow",]
+  },
+  {
+    id: 3,
+    src: "/gallery/2. Non-Prescription - Tints Rx.jpg",
+    alt: "Non-Prescription - Tints Rx",
+    featureIndex: 0,
+    tags: ["prescription flow", "RX", "eyewear"]
+  },
+  {
+    id: 4,
+    src: "/gallery/4. Success.jpg",
+    alt: "Add to Cart Success",
+    featureIndex: 0,
+    tags: ["prescription flow", "checkout"]
+  },
+  {
+    id: 5,
+    src: "/gallery/2. Single Vision - Select your lens upgrade - Tints Rx.jpg",
+    alt: "Mobile - Single Vision - Select your lens upgrade - Tints Rx",
+    featureIndex: 0,
+    tags: ["prescription flow", "mobile"]
+  },
+  {
+    id: 6,
+    src: "/gallery/2. Single Vision - Tints Rx - Light - Onyx.jpg",
+    alt: "Mobile - Single Vision - Tints Rx - Light - Onyx",
+    featureIndex: 0,
+    tags: ["prescription flow", "mobile"]
+  },
+  {
+    id: 7,
+    src: "/gallery/2. Single Vision - Tints Rx.jpg",
+    alt: "Mobile - Single Vision - Tints Rx",
+    featureIndex: 0,
+    tags: ["prescription flow", "mobile"]
+  },
+
+  // {
+  //   id: 4,
+  //   src: "/showcase/sunniesstudiosmobile.jpg",
+  //   alt: "Sunnies Studios Mobile",
+  //   featureIndex: 4,
+  //   tags: ["international", "multi-currency", "localization", "global", "mobile"]
+  // }
 ];
 
 export default function SunniesPage() {
   const [activeFeature, setActiveFeature] = useState(0);
+
+  const handleFeatureClick = (idx) => {
+    setActiveFeature(idx);
+  };
 
   useEffect(() => {
     document.body.style.overflow = "auto";
@@ -101,7 +172,7 @@ export default function SunniesPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0a0a]" />
         
         <div className="relative z-10 text-center px-4">
-          <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 p-4 shadow-2xl">
+          {/* <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 p-4 shadow-2xl">
             <Image
               src="/logos/sunnies-studios.png"
               alt="Sunnies Studios Logo"
@@ -109,7 +180,7 @@ export default function SunniesPage() {
               height={80}
               className="object-contain"
             />
-          </div>
+          </div> */}
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight">
             Sunnies Studios
           </h1>
@@ -163,7 +234,7 @@ export default function SunniesPage() {
           {features.map((feature, idx) => (
             <button
               key={feature.title}
-              onClick={() => setActiveFeature(idx)}
+              onClick={() => handleFeatureClick(idx)}
               className={`px-6 py-3 rounded-lg font-medium transition-all duration-300 ${
                 activeFeature === idx
                   ? 'bg-[#6D90B1] text-white'
@@ -204,6 +275,15 @@ export default function SunniesPage() {
           </div>
         </div>
       </div>
+
+      {/* Gallery Section */}
+      <GallerySnippet
+        title="Project Gallery"
+        subtitle="Click on the tags below to highlight related images"
+        features={features}
+        galleryImages={galleryImages}
+        accentColor="#6D90B1"
+      />
 
       {/* Stats Section */}
       <div className="bg-[#6D90B1]/10 border-y border-white/5 py-16">

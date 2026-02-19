@@ -10,7 +10,7 @@ const webApps = [
     id: "sunnies",
     title: "Sunnies Studios",
     type: "Shopify Plus Development",
-    description: "The largest eyewear brand in the Philippines with 60+ stores nationwide.",
+    description: "Sunnies Studios is a popular Philippine-based lifestyle and eyewear brand known for stylish, trend-driven sunglasses and prescription glasses designed in-house since its founding in 2013. It has grown beyond eyewear into a broader lifestyle company with beauty and café concepts, and is recognized for accessible fashion and retail experiences across the Philippines and Southeast Asia.",
     stacks: [
       { name: "Shopify Plus", icon: <SiShopify /> },
       { name: "JavaScript", icon: <FaCode /> },
@@ -166,10 +166,10 @@ export default function WebAppProjects() {
       <div className="max-w-[1600px] mx-auto relative z-10 px-0">
         <div className="text-center mb-12 px-4">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4 tracking-tight">
-            App Showcase
+            My Work Showcase
           </h2>
           <p className="text-base text-[#b8b8b8] max-w-2xl mx-auto">
-            A deeper look into my major projects.
+            This showcase features real, live projects I’ve built as a Shopify and Fullstack Developer. These aren’t just personal demos — they’re working solutions created for actual businesses, focused on performance, functionality, and user experience.
           </p>
         </div>
 
@@ -231,7 +231,7 @@ export default function WebAppProjects() {
 
                     <div className={`relative ${isCenter ? 'p-4 md:p-8 -mt-16 md:-mt-20' : 'p-2 md:p-4 -mt-10 md:-mt-12'} relative z-10 overflow-hidden`}>
                       <div className="flex items-center gap-2 md:gap-3 mb-2 md:mb-3">
-                        <div className="bg-white rounded-lg flex items-center justify-center shadow-lg flex-shrink-0">
+                        {/* <div className="bg-white rounded-lg flex items-center justify-center shadow-lg flex-shrink-0">
                           <Image
                             src={app.logo}
                             alt={`${app.title} Logo`}
@@ -239,7 +239,7 @@ export default function WebAppProjects() {
                             height={isCenter ? 40 : 28}
                             className={`object-contain ${isCenter ? 'w-10 h-10 p-2 md:w-14 md:h-14 md:p-3' : 'w-8 h-8 p-1 md:w-10 md:h-10 md:p-2'}`}
                           />
-                        </div>
+                        </div> */}
                         <h3 className={`font-bold text-white tracking-tight truncate ${
                           isCenter ? 'text-lg md:text-3xl' : 'text-xs md:text-base'
                         }`}>

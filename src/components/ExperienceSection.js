@@ -47,7 +47,7 @@ export default function ExperienceSection() {
                         Swipe through my timeline. Each card highlights an experience and its logo.
                     </p>
                 </div>
-                <div className="w-full overflow-x-auto flex flex-row gap-6 px-2 pb-8" style={{ scrollSnapType: 'x mandatory' }}>
+                <div className="w-full overflow-x-auto flex flex-row gap-6 px-2" style={{ scrollSnapType: 'x mandatory' }}>
                     {experiences.map((exp, idx) => (
                         <motion.div
                             key={exp.title + idx}
@@ -56,7 +56,7 @@ export default function ExperienceSection() {
                                 width: '80vw',
                                 minWidth: '80vw',
                                 maxWidth: '90vw',
-                                height: '600px',
+                                height: '430px',
                                 scrollSnapAlign: 'center',
                                 display: 'flex',
                                 flexDirection: 'column',
@@ -68,7 +68,7 @@ export default function ExperienceSection() {
                             onClick={() => setActiveIdx(idx)}
                         >
                             <div className="flex flex-col items-center mb-6">
-                                <div className="relative w-[200px] h-[40px] mb-4">
+                                <div className="relative w-[200px] h-[60px] mb-4">
                                     <Image
                                         src={exp.logo}
                                         alt={`${exp.company} Logo`}
@@ -81,7 +81,7 @@ export default function ExperienceSection() {
                             </div>
                             <h2 className="text-xl font-bold mb-1 text-white text-center">{exp.title}</h2>
                             <h3 className="text-base font-semibold mb-2 text-center">{exp.company}</h3>
-                            <p className="text-base leading-relaxed text-center">{exp.description}</p>
+                            <p className="text-xs leading-relaxed text-center">{exp.description}</p>
                         </motion.div>
                     ))}
                 </div>

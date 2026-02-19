@@ -21,7 +21,7 @@ export default function Home() {
         <AboutMeDraggable />
         <ExperienceSection />
         {/* <SkillSection /> */}
-        {/* <WebAppProjects /> */}
+        <WebAppProjects />
         <ProjectSection />
         <ContactSection />
       </main>

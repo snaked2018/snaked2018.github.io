@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaArrowLeft, FaCheckCircle, FaServer, FaCloud, FaTools, FaGlobe } from "react-icons/fa";
 import { SiPhp, SiTailwindcss } from "react-icons/si";
+import GallerySnippet from "@/components/GallerySnippet";
 
 const features = [
   {
@@ -16,7 +17,8 @@ const features = [
       "Player data management system",
       "Anti-cheat and security measures",
       "Event systems and custom quests"
-    ]
+    ],
+    tags: ["server", "C++", "game", "anti-cheat", "NPC"]
   },
   {
     title: "Web Control Panel",
@@ -28,7 +30,8 @@ const features = [
       "Server status dashboard",
       "Ban and moderation tools",
       "Log viewer and analytics"
-    ]
+    ],
+    tags: ["PHP", "admin", "dashboard", "panel", "management"]
   },
   {
     title: "VPS Management",
@@ -40,7 +43,8 @@ const features = [
       "Backup and recovery systems",
       "Network security configuration",
       "24/7 server monitoring"
-    ]
+    ],
+    tags: ["VPS", "Linux", "cloud", "security", "monitoring"]
   },
   {
     title: "cPanel Integration",
@@ -52,7 +56,33 @@ const features = [
       "Database management (MySQL)",
       "SSL certificate installation",
       "File manager and FTP access"
-    ]
+    ],
+    tags: ["cPanel", "domain", "SSL", "MySQL", "email"]
+  }
+];
+
+// Gallery images for ragnarok project
+const galleryImages = [
+  {
+    id: 1,
+    src: "/showcase-thumbnail/workstitch.jpg",
+    alt: "Remix Ragnarok Online",
+    featureIndex: 0,
+    tags: ["server", "C++", "game", "anti-cheat", "NPC", "PHP", "admin", "dashboard", "panel", "management", "VPS", "Linux", "cloud", "security", "monitoring", "cPanel", "domain", "SSL", "MySQL", "email"]
+  },
+  {
+    id: 2,
+    src: "/showcase/workstitch.png",
+    alt: "Web Control Panel",
+    featureIndex: 1,
+    tags: ["PHP", "admin", "dashboard", "panel", "management"]
+  },
+  {
+    id: 3,
+    src: "/showcase/workstitchmobile.png",
+    alt: "Mobile Interface",
+    featureIndex: 3,
+    tags: ["cPanel", "domain", "mobile", "responsive"]
   }
 ];
 
@@ -98,7 +128,7 @@ export default function RagnarokPage() {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0a0a]" />
         
         <div className="relative z-10 text-center px-4">
-          <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 p-4 shadow-2xl">
+          {/* <div className="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-6 p-4 shadow-2xl">
             <Image
               src="/logos/rathena.png"
               alt="rAthena Logo"
@@ -106,7 +136,7 @@ export default function RagnarokPage() {
               height={80}
               className="object-contain"
             />
-          </div>
+          </div> */}
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-4 tracking-tight">
             Remix Ragnarok Online
           </h1>
@@ -192,6 +222,15 @@ export default function RagnarokPage() {
           </div>
         </div>
       </div>
+
+      {/* Gallery Section */}
+      <GallerySnippet
+        title="Project Gallery"
+        subtitle="Click on the tags below to highlight related images"
+        features={features}
+        galleryImages={galleryImages}
+        accentColor="#f97316"
+      />
 
       {/* Stats Section */}
       <div className="bg-orange-500/10 border-y border-white/5 py-16">
