@@ -33,10 +33,10 @@ const webApps = [
       { name: "Firebase", icon: <FaCloud /> },
       { name: "Material UI", icon: <FaDatabase /> },
     ],
-    image: "/showcase-thumbnail/lemonjelly.webp",
-    logo: "/logos/lemonjelly.png",
+    image: "/gallery/crm/remix-crm-dash.jpg",
+    logo: "/logos/remix-crm.png",
     link: "/crm",
-    color: "#816F00",
+    color: "#1a1a1a",
   },
   {
     id: "ragnarok",
@@ -49,10 +49,10 @@ const webApps = [
       { name: "C++ Server", icon: <FaCode /> },
       { name: "VPS/cPanel", icon: <FaDatabase /> },
     ],
-    image: "/showcase-thumbnail/workstitch.jpg",
+    image: "/gallery/remixro/remixro.png",
     logo: "/logos/rathena.png",
     link: "/ragnarok",
-    color: "#E8551A",
+    color: "#00FF00",
   },
 ];
 
@@ -325,7 +325,7 @@ export default function WebAppProjects() {
         <div className="mt-12 text-center mx-2">
           <p className="text-white/50 text-sm">
             Want to see more of my work? Check out the{' '}
-            <span className="text-white/70 underline underline-offset-4">project gallery</span> below.
+            <span className="text-white/70 underline underline-offset-4">next section</span> below.
           </p>
         </div>
       </div>

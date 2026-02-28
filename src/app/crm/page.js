@@ -8,56 +8,24 @@ import GallerySnippet from "@/components/GallerySnippet";
 
 const features = [
   {
-    title: "Lead Management",
-    description: "Complete sales funnel tracking",
-    icon: <FaUsers />,
-    details: [
-      "Lead capture and qualification",
-      "Sales pipeline visualization",
-      "Lead scoring system",
-      "Automated lead assignment",
-      "Follow-up reminders"
-    ],
-    tags: ["lead", "sales", "pipeline", "automation", "CRM"]
+    title: "Lead & Client Management",
+    description: "Internal organization system for managing company-client relationships, tracking leads, client communications, and sales pipelines",
+    tags: ["lead", "client", "sales", "pipeline", "CRM", "relationship"]
   },
   {
-    title: "Automated Workflows",
-    description: "Trigger-based task automation",
-    icon: <FaCogs />,
-    details: [
-      "Visual workflow builder",
-      "Trigger conditions setup",
-      "Email automation",
-      "Task creation triggers",
-      "Custom automation rules"
-    ],
-    tags: ["automation", "workflow", "trigger", "email", "tasks"]
+    title: "Employee & Team Management",
+    description: "Internal tool for managing team members, assigning clients to employees, tracking performance, and team productivity",
+    tags: ["employee", "team", "management", "performance", "organization"]
   },
   {
-    title: "Analytics Dashboard",
-    description: "Real-time business insights",
-    icon: <FaChartLine />,
-    details: [
-      "Custom report builder",
-      "KPI tracking",
-      "Sales forecasting",
-      "Team performance metrics",
-      "Exportable reports"
-    ],
-    tags: ["analytics", "dashboard", "reports", "KPI", "metrics"]
+    title: "Task & Workflow Automation",
+    description: "Automate internal workflows including client follow-ups, reminders, task assignments, and notification systems",
+    tags: ["automation", "workflow", "task", "reminder", "notification"]
   },
   {
-    title: "API Integration",
-    description: "Connect with external services",
-    icon: <FaPlug />,
-    details: [
-      "RESTful API endpoints",
-      "Webhook support",
-      "Third-party app connections",
-      "Data sync capabilities",
-      "Custom integration development"
-    ],
-    tags: ["API", "webhook", "integration", "sync", "REST"]
+    title: "Email & Template System",
+    description: "Built-in email management system with customizable templates for client communications, follow-ups, and announcements",
+    tags: ["email", "template", "communication", "automation", "newsletter"]
   }
 ];
 
@@ -65,24 +33,66 @@ const features = [
 const galleryImages = [
   {
     id: 1,
-    src: "/showcase-thumbnail/lemonjelly.webp",
-    alt: "CRM Dashboard",
+    src: "/gallery/crm/remix-crm-dash.jpg",
+    alt: "CRM Dashboard Overview",
     featureIndex: 0,
-    tags: ["lead", "sales", "pipeline", "automation", "CRM", "analytics", "dashboard", "reports", "KPI", "metrics", "API", "webhook", "integration", "sync", "REST", "automation", "workflow", "trigger", "email", "tasks"]
+    tags: ["CRM", "dashboard", "lead", "client", "relationship", "pipeline"]
   },
   {
     id: 2,
-    src: "/showcase/lemonjelly.webp",
-    alt: "Lead Management",
+    src: "/gallery/crm/remix-crm-dark.jpg",
+    alt: "CRM Dark Mode Dashboard",
     featureIndex: 0,
-    tags: ["lead", "sales", "pipeline", "automation", "CRM"]
+    tags: ["CRM", "dashboard", "dark mode", "lead", "client", "relationship"]
   },
   {
     id: 3,
-    src: "/showcase/lemonjellymobile.png",
-    alt: "Mobile Interface",
+    src: "/gallery/crm/remix-crm-client.jpg",
+    alt: "Client Management Module",
+    featureIndex: 0,
+    tags: ["lead", "client", "relationship", "CRM", "pipeline"]
+  },
+  {
+    id: 4,
+    src: "/gallery/crm/remix-crm-employee.jpg",
+    alt: "Employee Management",
+    featureIndex: 1,
+    tags: ["employee", "team", "management", "performance", "organization"]
+  },
+  {
+    id: 5,
+    src: "/gallery/crm/remix-crm-employee-preview.jpg",
+    alt: "Employee Performance Preview",
+    featureIndex: 1,
+    tags: ["employee", "team", "performance", "metrics", "organization"]
+  },
+  {
+    id: 6,
+    src: "/gallery/crm/remix-crm-notes.jpg",
+    alt: "Notes & Activity Tracking",
     featureIndex: 2,
-    tags: ["analytics", "dashboard", "mobile", "responsive"]
+    tags: ["automation", "workflow", "task", "notes", "tracking"]
+  },
+  {
+    id: 7,
+    src: "/gallery/crm/remix-crm-reminder.jpg",
+    alt: "Reminder & Notification System",
+    featureIndex: 2,
+    tags: ["automation", "workflow", "task", "reminder", "notification"]
+  },
+  {
+    id: 8,
+    src: "/gallery/crm/remix-crm-template-email.jpg",
+    alt: "Email Template Builder",
+    featureIndex: 3,
+    tags: ["email", "template", "communication", "automation", "newsletter"]
+  },
+  {
+    id: 9,
+    src: "/gallery/crm/remix-crm-mail-system.jpg",
+    alt: "Email Management System",
+    featureIndex: 3,
+    tags: ["email", "template", "communication", "automation", "newsletter"]
   }
 ];
 
@@ -119,7 +129,7 @@ export default function CrmPage() {
       {/* Hero Section */}
       <div className="relative h-[50vh] min-h-[400px] flex items-center justify-center overflow-hidden">
         <Image
-          src="/showcase-thumbnail/lemonjelly.webp"
+          src="/gallery/crm/remix-crm-dash.jpg"
           alt="CRM Application"
           fill
           className="object-cover opacity-40"
@@ -163,6 +173,15 @@ export default function CrmPage() {
               <span>Material UI</span>
             </div>
           </div>
+          <a
+            href="https://remix-crm-eta.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 mt-8 px-8 py-3 bg-white text-black font-semibold rounded-lg transition-all duration-300 hover:bg-white/90 hover:gap-4"
+          >
+            <span>View Live Site</span>
+            <FaExternalLinkAlt className="text-sm" />
+          </a>
         </div>
       </div>
 
@@ -174,30 +193,6 @@ export default function CrmPage() {
         galleryImages={galleryImages}
         accentColor="#22c55e"
       />
-
-      {/* Stats Section */}
-      <div className="bg-green-500/10 border-y border-white/5 py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">10K+</div>
-              <div className="text-white/50">Leads Managed</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">50+</div>
-              <div className="text-white/50">Automation Workflows</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">99.9%</div>
-              <div className="text-white/50">Uptime</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">Real-time</div>
-              <div className="text-white/50">Analytics</div>
-            </div>
-          </div>
-        </div>
-      </div>
 
       {/* Footer Navigation */}
       <div className="py-12 text-center">

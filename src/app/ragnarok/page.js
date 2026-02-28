@@ -65,22 +65,29 @@ const features = [
 const galleryImages = [
   {
     id: 1,
-    src: "/showcase-thumbnail/workstitch.jpg",
+    src: "/gallery/remixro/remixro.png",
     alt: "Remix Ragnarok Online",
     featureIndex: 0,
     tags: ["server", "C++", "game", "anti-cheat", "NPC", "PHP", "admin", "dashboard", "panel", "management", "VPS", "Linux", "cloud", "security", "monitoring", "cPanel", "domain", "SSL", "MySQL", "email"]
   },
   {
     id: 2,
-    src: "/showcase/workstitch.png",
-    alt: "Web Control Panel",
+    src: "/gallery/remixro/14.png",
+    alt: "Logo",
     featureIndex: 1,
     tags: ["PHP", "admin", "dashboard", "panel", "management"]
   },
   {
     id: 3,
-    src: "/showcase/workstitchmobile.png",
-    alt: "Mobile Interface",
+    src: "/gallery/remixro/loadingB.png",
+    alt: "Loading Screens",
+    featureIndex: 3,
+    tags: ["cPanel", "domain", "mobile", "responsive"]
+  },
+  {
+    id: 4,
+    src: "/gallery/remixro/loadingC.png",
+    alt: "Loading Screens",
     featureIndex: 3,
     tags: ["cPanel", "domain", "mobile", "responsive"]
   }
@@ -119,7 +126,7 @@ export default function RagnarokPage() {
       {/* Hero Section */}
       <div className="relative h-[50vh] min-h-[400px] flex items-center justify-center overflow-hidden">
         <Image
-          src="/showcase-thumbnail/workstitch.jpg"
+          src="/gallery/remixro/BG-1.jpg"
           alt="Remix Ragnarok Online"
           fill
           className="object-cover opacity-40"
@@ -174,30 +181,6 @@ export default function RagnarokPage() {
         galleryImages={galleryImages}
         accentColor="#f97316"
       />
-
-      {/* Stats Section */}
-      <div className="bg-orange-500/10 border-y border-white/5 py-16">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">500K+</div>
-              <div className="text-white/50">Registered Players</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">10+</div>
-              <div className="text-white/50">Years Running</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">Global</div>
-              <div className="text-white/50">Player Base</div>
-            </div>
-            <div>
-              <div className="text-4xl font-bold text-white mb-2">Custom</div>
-              <div className="text-white/50">Content</div>
-            </div>
-          </div>
-        </div>
-      </div>
 
       {/* Footer Navigation */}
       <div className="py-12 text-center">
