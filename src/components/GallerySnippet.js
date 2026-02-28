@@ -1,7 +1,7 @@
 "use client";
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
-import { FaTimes, FaChevronLeft, FaChevronRight, FaExpand, FaRedo } from "react-icons/fa";
+import { FaTimes, FaChevronLeft, FaChevronRight, FaExpand, FaRedo, FaPlay } from "react-icons/fa";
 
 export default function GallerySnippet({ 
   title = "Project Gallery", 
@@ -12,6 +12,7 @@ export default function GallerySnippet({
 }) {
   const [activeFeature, setActiveFeature] = useState(0);
   const [activeTag, setActiveTag] = useState(null);
+  const [showAllImages, setShowAllImages] = useState(true);
   const [highlightedImage, setHighlightedImage] = useState(null);
   const [modalImage, setModalImage] = useState(null);
   const [imageRotation, setImageRotation] = useState(0);
@@ -23,6 +24,7 @@ export default function GallerySnippet({
     setActiveFeature(idx);
     setActiveTag(null);
     setHighlightedImage(null);
+    setShowAllImages(false);
   };
 
   const handleTagClick = (tag, featureIndex) => {
@@ -38,7 +40,12 @@ export default function GallerySnippet({
   // Filter images based on active feature or tag
   const filteredImages = activeTag
     ? galleryImages.filter(img => img.tags.includes(activeTag))
-    : galleryImages.filter(img => img.featureIndex === activeFeature);
+    : showAllImages
+      ? galleryImages
+      : galleryImages.filter(img => img.featureIndex === activeFeature);
+
+  // Show all images if filtered result is empty
+  const displayImages = filteredImages.length > 0 ? filteredImages : galleryImages;
 
   const openModal = (image) => {
     setModalImage(image);
@@ -58,17 +65,16 @@ export default function GallerySnippet({
   };
 
   const navigateModal = (direction) => {
-    const allImages = activeTag ? filteredImages : galleryImages;
-    const currentIndex = allImages.findIndex(img => img.id === modalImage.id);
+    const currentIndex = displayImages.findIndex(img => img.id === modalImage.id);
     let newIndex;
     
     if (direction === 'next') {
-      newIndex = (currentIndex + 1) % allImages.length;
+      newIndex = (currentIndex + 1) % displayImages.length;
     } else {
-      newIndex = (currentIndex - 1 + allImages.length) % allImages.length;
+      newIndex = (currentIndex - 1 + displayImages.length) % displayImages.length;
     }
     
-    setModalImage(allImages[newIndex]);
+    setModalImage(displayImages[newIndex]);
   };
 
   // Touch swipe handlers
@@ -130,12 +136,46 @@ export default function GallerySnippet({
         </div>
       )}
 
+      {/* Feature Description */}
+      {features.length > 0 && features[activeFeature] && !showAllImages && (
+        <div className="mb-12 p-8 bg-white/5 rounded-2xl border border-white/10 max-w-4xl mx-auto text-center">
+          <h3 
+            className="text-2xl font-bold text-white mb-3"
+            style={{ color: accentColor }}
+          >
+            {features[activeFeature].title}
+          </h3>
+          <p className="text-white/70 text-lg mb-6">
+            {features[activeFeature].description}
+          </p>
+          <div className="flex flex-wrap justify-center gap-2">
+            {features[activeFeature]?.tags.map((tag) => (
+              <button
+                key={tag}
+                onClick={() => handleTagClick(tag, activeFeature)}
+                className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all duration-300 ${
+                  activeTag === tag
+                    ? 'text-white'
+                    : 'bg-white/10 text-white/70 hover:bg-white/20 border border-white/10'
+                }`}
+                style={{
+                  backgroundColor: activeTag === tag ? accentColor : undefined
+                }}
+              >
+                {tag}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
       {/* Tags Filter */}
       <div className="flex flex-wrap justify-center gap-2 mb-12">
         <button
           onClick={() => {
             setActiveTag(null);
             setHighlightedImage(null);
+            setShowAllImages(true);
           }}
           className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-300 ${
             activeTag === null
@@ -168,7 +208,7 @@ export default function GallerySnippet({
 
       {/* Gallery Grid */}
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {(activeTag ? filteredImages : galleryImages).map((image) => (
+        {displayImages.map((image) => (
           <div
             key={image.id}
             className={`relative aspect-video rounded-xl overflow-hidden border-2 transition-all duration-500 cursor-pointer group ${
@@ -182,16 +222,28 @@ export default function GallerySnippet({
             }}
             onClick={() => openModal(image)}
           >
-            <Image
-              src={image.src}
-              alt={image.alt}
-              fill
-              className="object-cover"
-            />
+            {image.src.match(/\.(mov|mp4)$/i) ? (
+              <video
+                src={image.src}
+                alt={image.alt}
+                className="w-full h-full object-cover"
+              />
+            ) : (
+              <Image
+                src={image.src}
+                alt={image.alt}
+                fill
+                className="object-cover"
+              />
+            )}
             {/* Hover overlay with expand icon */}
             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
               <div className="w-12 h-12 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center">
-                <FaExpand className="text-white text-xl" />
+                {image.src.match(/\.(mov|mp4)$/i) ? (
+                  <FaPlay className="text-white text-xl ml-1" />
+                ) : (
+                  <FaExpand className="text-white text-xl" />
+                )}
               </div>
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
@@ -242,7 +294,7 @@ export default function GallerySnippet({
           </button>
 
           {/* Navigation buttons */}
-          {(activeTag ? filteredImages : galleryImages).length > 1 && (
+          {displayImages.length > 1 && (
             <>
               <button
                 className="fixed left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors z-10"
@@ -288,18 +340,30 @@ export default function GallerySnippet({
             <div className={`w-full md:w-auto md:max-w-full rounded-xl overflow-hidden bg-black shadow-2xl flex justify-center items-center transition-all duration-300 ${
               imageRotation % 180 !== 0 ? 'h-screen max-h-none py-4' : ''
             }`}>
-              <Image
-                src={modalImage.src}
-                alt={modalImage.alt}
-                width={1200}
-                height={800}
-                className={`object-contain transition-all duration-300 ${
-                  imageRotation % 180 !== 0 ? 'h-full w-auto max-w-[90vw]' : 'w-full md:w-auto md:max-w-full h-auto'
-                }`}
-                style={{ transform: `rotate(${imageRotation}deg)` }}
-                priority
-                unoptimized
-              />
+              {modalImage.src.match(/\.(mov|mp4)$/i) ? (
+                <video
+                  src={modalImage.src}
+                  alt={modalImage.alt}
+                  controls
+                  className={`max-h-[80vh] w-auto object-contain ${
+                    imageRotation % 180 !== 0 ? 'h-full w-auto max-w-[90vw]' : 'w-full md:w-auto md:max-w-full'
+                  }`}
+                  style={{ transform: `rotate(${imageRotation}deg)` }}
+                />
+              ) : (
+                <Image
+                  src={modalImage.src}
+                  alt={modalImage.alt}
+                  width={1200}
+                  height={800}
+                  className={`object-contain transition-all duration-300 ${
+                    imageRotation % 180 !== 0 ? 'h-full w-auto max-w-[90vw]' : 'w-full md:w-auto md:max-w-full h-auto'
+                  }`}
+                  style={{ transform: `rotate(${imageRotation}deg)` }}
+                  priority
+                  unoptimized
+                />
+              )}
             </div>
             <button
               className="fixed top-16 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-colors z-50 md:hidden"
@@ -310,33 +374,6 @@ export default function GallerySnippet({
             >
               <FaRedo className="text-xl" />
             </button>
-          </div>
-        </div>
-      )}
-
-      {/* Current Feature Tags */}
-      {features.length > 0 && (
-        <div className="mt-12 p-6 bg-white/5 rounded-xl border border-white/10">
-          <h3 className="text-lg font-semibold text-white mb-4">
-            Tags for: {features[activeFeature]?.title || 'All Images'}
-          </h3>
-          <div className="flex flex-wrap gap-2">
-            {features[activeFeature]?.tags.map((tag) => (
-              <button
-                key={tag}
-                onClick={() => handleTagClick(tag, activeFeature)}
-                className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all duration-300 ${
-                  activeTag === tag
-                    ? 'text-white'
-                    : 'bg-white/10 text-white/70 hover:bg-white/20 border border-white/10'
-                }`}
-                style={{
-                  backgroundColor: activeTag === tag ? accentColor : undefined
-                }}
-              >
-                {tag}
-              </button>
-            ))}
           </div>
         </div>
       )}

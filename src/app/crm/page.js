@@ -166,63 +166,6 @@ export default function CrmPage() {
         </div>
       </div>
 
-      {/* Features Section */}
-      <div className="max-w-7xl mx-auto px-4 py-20">
-        <h2 className="text-4xl font-bold text-white mb-4 text-center">
-          Key Features
-        </h2>
-        <p className="text-white/50 text-center mb-16 max-w-2xl mx-auto">
-          Comprehensive CRM functionality designed to streamline your business operations
-        </p>
-
-        {/* Feature Navigation */}
-        <div className="flex flex-wrap justify-center gap-4 mb-12">
-          {features.map((feature, idx) => (
-            <button
-              key={feature.title}
-              onClick={() => setActiveFeature(idx)}
-              className={`px-6 py-3 rounded-lg font-medium transition-all duration-300 flex items-center gap-2 ${
-                activeFeature === idx
-                  ? 'bg-green-500 text-white'
-                  : 'bg-white/5 text-white/70 hover:bg-white/10 border border-white/10'
-              }`}
-            >
-              <span className="text-lg">{feature.icon}</span>
-              <span>{feature.title}</span>
-            </button>
-          ))}
-        </div>
-
-        {/* Active Feature Details */}
-        <div className="bg-nav-gradient border border-[#454545] rounded-2xl p-8 md:p-12">
-          <div className="flex items-start gap-4 mb-8">
-            <div className="w-12 h-12 bg-green-500/20 rounded-xl flex items-center justify-center flex-shrink-0">
-              <FaCheckCircle className="text-green-400 text-xl" />
-            </div>
-            <div>
-              <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
-                {features[activeFeature].title}
-              </h3>
-              <p className="text-white/60">
-                {features[activeFeature].description}
-              </p>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-4">
-            {features[activeFeature].details.map((detail, idx) => (
-              <div 
-                key={idx}
-                className="flex items-start gap-3 p-4 bg-white/5 rounded-xl border border-white/5"
-              >
-                <span className="text-green-400 mt-1">•</span>
-                <span className="text-white/80">{detail}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
       {/* Gallery Section */}
       <GallerySnippet
         title="Project Gallery"

@@ -10,58 +10,23 @@ import GallerySnippet from "@/components/GallerySnippet";
 const features = [
   {
     title: "Prescription Flow",
-    description: "Custom prescription workflow for eyewear orders",
-    details: [
-      "Integrated prescription form with validation",
-      "Support for single vision, bifocal, and progressive lenses",
-      "RX data capture and order processing",
-      "Prescription verification system"
-    ],
+    description: "Custom prescription workflow for eyewear orders with integrated form validation, support for single vision, bifocal, and progressive lenses, RX data capture and order processing, and prescription verification system",
     tags: ["prescription flow", "RX", "eyewear", "checkout", "mobile"]
   },
   {
     title: "Application Integration",
-    description: "Third-party API integrations for fulfillment systems",
-    details: [
-      "Inventory management system integration",
-      "Order sync with fulfillment centers",
-      "Shipping provider APIs (FedEx, UPS, USPS)",
-      "Real-time stock updates"
-    ],
-    tags: ["API", "integration", "inventory", "shipping"]
+    description: "Rebuilt Boost AI Core filter app for product listing page, optimised search bar, Swym wishlist integration using API, Klaviyo newsletter API integration",
+    tags: ["API", "integration", "product listing", "search", "wishlist", "application integration", "newsletter"]
   },
   {
     title: "Virtual Try-on",
     description: "AR-powered virtual try-on experience for customers",
-    details: [
-      "Face scanning technology",
-      "Real-time lens simulation",
-      "Multiple frametry-on capability",
-      "Social media sharing integration"
-    ],
-    tags: ["AR", "virtual", "try-on", "face scan"]
+    tags: ["virtual try-on", "AR", "face scan"]
   },
   {
     title: "Customise Your Flask",
     description: "Interactive product customization tool",
-    details: [
-      "Real-time preview rendering",
-      "Custom engraving options",
-      "Color and material selection",
-      "Price calculator integration"
-    ],
-    tags: ["customize", "preview", "engraving", "product"]
-  },
-  {
-    title: "International Revamp",
-    description: "Multi-country store expansion and localization",
-    details: [
-      "Multi-currency support (PHP, USD, AUD, SGD)",
-      "Localized content and translations",
-      "Region-specific product catalogs",
-      "International shipping calculations"
-    ],
-    tags: ["international", "multi-currency", "localization", "global"]
+    tags: ["customize", "bottle", "cap", "boot", "engraved"]
   }
 ];
 
@@ -115,6 +80,97 @@ const galleryImages = [
     alt: "Mobile - Single Vision - Tints Rx",
     featureIndex: 0,
     tags: ["prescription flow", "mobile"]
+  },
+  {
+    id: 8,
+    src: "/gallery/klaviyo-signup.jpg",
+    alt: "Klaviyo Signup Integration",
+    featureIndex: 1,
+    tags: ["application integration", "API", "integration", "newsletter", "klaviyo"]
+  },
+  {
+    id: 9,
+    src: "/gallery/swym-wishlist.jpg",
+    alt: "Swym Wishlist Integration",
+    featureIndex: 1,
+    tags: ["application integration", "API", "integration", "wishlist"]
+  },
+  {
+    id: 10,
+    src: "/gallery/opt-search-bar.jpg",
+    alt: "Optimised Search Bar",
+    featureIndex: 1,
+    tags: ["application integration", "API", "integration", "search"]
+  },
+  {
+    id: 11,
+    src: "/gallery/product-listing.jpg",
+    alt: "Optimised Product Listing",
+    featureIndex: 1,
+    tags: ["application integration", "API", "integration", "product listing"]
+  },
+  {
+    id: 12,
+    src: "/gallery/swym-wishlist-added.jpg",
+    alt: "Swym Wishlist Added",
+    featureIndex: 1,
+    tags: ["application integration", "API", "integration", "wishlist"]
+  },
+  {
+    id: 13,
+    src: "/gallery/vto-spot.png",
+    alt: "Virtual Try-on Spot",
+    featureIndex: 2,
+    tags: ["virtual try-on", "AR", "face scan"]
+  },
+  {
+    id: 14,
+    src: "/gallery/vto-sample.mov",
+    alt: "Virtual Try-on Spot",
+    featureIndex: 2,
+    tags: ["virtual try-on", "AR", "face scan"]
+  },
+  {
+    id: 15,
+    src: "/gallery/vto-feature.mov",
+    alt: "Virtual Try-on Sample",
+    featureIndex: 2,
+    tags: ["virtual try-on", "AR", "face scan"]
+  },
+  {
+    id: 16,
+    src: "/gallery/flask-add.jpg",
+    alt: "Flask Added to Cart",
+    featureIndex: 3,
+    tags: ["Sunnies Flask", "Added to bag", "flask", "customize"]
+  },
+  {
+    id: 17,
+    src: "/gallery/flask-boot.jpg",
+    alt: "Flask Boot",
+    featureIndex: 3,
+    tags: ["Sunnies Flask", "boot", "flask", "customize"]
+  },
+  {
+    id: 18,
+    src: "/gallery/flask-build.jpg",
+    alt: "Flask Bottle",
+    featureIndex: 3,
+    tags: ["Sunnies Flask", "bottle", "flask", "customize"]
+  },
+  {
+    id: 19,
+    src: "/gallery/flask-cap.jpg",
+    alt: "Flask Cap",
+    featureIndex: 3,
+    tags: ["Sunnies Flask", "cap", "flask", "customize"]
+  },
+  {
+    id: 20,
+    src: "/gallery/flask-engrave.jpg",
+    alt: "Flask Engraved",
+    featureIndex: 3,
+    tags: ["Sunnies Flask", "engraved", "flask", "customize"]
   },
 
   // {
@@ -185,7 +241,7 @@ export default function SunniesPage() {
             Sunnies Studios
           </h1>
           <p className="text-xl text-white/70 max-w-2xl mx-auto">
-            The largest eyewear brand in the Philippines with 60+ stores nationwide
+            Senior Developer | 200+ Projects Delivered | One of the largest eyewear brands in the Philippines with 60+ physical stores and a powerful ecommerce platform
           </p>
           
           {/* Tech Stack */}
@@ -220,61 +276,6 @@ export default function SunniesPage() {
         </div>
       </div>
 
-      {/* Features Section */}
-      <div className="max-w-7xl mx-auto px-4 py-20">
-        <h2 className="text-4xl font-bold text-white mb-4 text-center">
-          Key Features Developed
-        </h2>
-        <p className="text-white/50 text-center mb-16 max-w-2xl mx-auto">
-          A comprehensive breakdown of the major features built for Sunnies Studios
-        </p>
-
-        {/* Feature Navigation */}
-        <div className="flex flex-wrap justify-center gap-4 mb-12">
-          {features.map((feature, idx) => (
-            <button
-              key={feature.title}
-              onClick={() => handleFeatureClick(idx)}
-              className={`px-6 py-3 rounded-lg font-medium transition-all duration-300 ${
-                activeFeature === idx
-                  ? 'bg-[#6D90B1] text-white'
-                  : 'bg-white/5 text-white/70 hover:bg-white/10 border border-white/10'
-              }`}
-            >
-              {feature.title}
-            </button>
-          ))}
-        </div>
-
-        {/* Active Feature Details */}
-        <div className="bg-nav-gradient border border-[#454545] rounded-2xl p-8 md:p-12">
-          <div className="flex items-start gap-4 mb-8">
-            <div className="w-12 h-12 bg-[#6D90B1]/20 rounded-xl flex items-center justify-center flex-shrink-0">
-              <FaCheckCircle className="text-[#6D90B1] text-xl" />
-            </div>
-            <div>
-              <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">
-                {features[activeFeature].title}
-              </h3>
-              <p className="text-white/60">
-                {features[activeFeature].description}
-              </p>
-            </div>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-4">
-            {features[activeFeature].details.map((detail, idx) => (
-              <div 
-                key={idx}
-                className="flex items-start gap-3 p-4 bg-white/5 rounded-xl border border-white/5"
-              >
-                <span className="text-[#6D90B1] mt-1">•</span>
-                <span className="text-white/80">{detail}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
 
       {/* Gallery Section */}
       <GallerySnippet
