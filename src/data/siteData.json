@@ -87,8 +87,8 @@
       { "name": "Home", "path": "/" },
       { "name": "About", "path": "/#about" },
       { "name": "Experience", "path": "/#experience" },
-      { "name": "Skill", "path": "/#skill" },
-      { "name": "Projects", "path": "/#projects" },
+      { "name": "Showcase", "path": "/#webapps" },
+      { "name": "Gallery", "path": "/#projects" },
       { "name": "Contact", "path": "/#contact" }
     ]
   },
