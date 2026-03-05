@@ -87,9 +87,9 @@ const aboutContent = {
   },
   stats: [
     { label: "Years Experience", value: "8+" },
-    { label: "Projects Completed", value: "300+" },
-    { label: "Stores Launched", value: "60+" },
-    { label: "Tech Stack", value: "MERN" },
+    { label: "Projects Completed", value: "500+" },
+    { label: "Stores Launched", value: "30+" },
+    { label: "</> Stack", value: "MERN" },
   ],
   location: "Philippines (GMT+8)",
   availability: "Remote Worldwide",
