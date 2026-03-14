@@ -159,7 +159,7 @@ function ProjectModal({ project, onClose }) {
       </div>
 
       {/* Main content */}
-      <div className="relative w-full min-h-[100vh] md:min-h-[80vh] flex items-center justify-center overflow-hidden">
+      <div className="relative w-full min-h-[100vh] md:min-h-[90vh] flex items-center justify-center overflow-hidden">
         <Image
           src={project.preview}
           alt={project.title + " Preview"}
