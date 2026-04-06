@@ -2,8 +2,7 @@
 import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { FaFacebookF, FaGithub, FaLinkedinIn } from 'react-icons/fa';
-import { SiUpwork } from 'react-icons/si';
+
 import siteData from '@/data/siteData.json';
 
 export default function HeroSection() {
@@ -114,7 +113,7 @@ export default function HeroSection() {
             )}
           </p>
           
-          <div className="flex flex-wrap justify-center md:justify-start items-center gap-3 md:gap-4 mt-4 md:mt-8 w-full">
+           <div className="flex flex-wrap justify-center md:justify-start items-center gap-3 md:gap-4 mt-4 md:mt-8 w-full">
             <Link 
               href="#contact" 
               className="relative hover-silver-border flex items-center justify-center px-5 py-2.5 md:py-3 bg-nav-gradient border border-[#333] text-white text-sm font-medium rounded-full hover:bg-[#222] transition duration-300 mb-3 md:mb-0 w-[calc(50%-0.375rem)] md:w-auto overflow-hidden"
@@ -128,7 +127,7 @@ export default function HeroSection() {
             </Link>
             
             <Link 
-              href={personal.socialLinks.upwork} 
+              href="/resume/RON RECIPROCO.pdf" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="relative hover-silver-border flex items-center justify-center px-5 py-2.5 md:py-3 bg-nav-gradient border border-[#333] text-white text-sm font-medium rounded-full hover:bg-[#222] transition duration-300 mb-3 md:mb-0 w-[calc(50%-0.375rem)] md:w-auto overflow-hidden"
@@ -136,36 +135,8 @@ export default function HeroSection() {
               <span className="silver-border absolute inset-0 rounded-full silver-gradient blur-sm"></span>
               <span className="absolute inset-[1.5px] rounded-full bg-[#111] z-10"></span>
               <span className="flex items-center gap-2 relative z-20">
-                <SiUpwork className="mr-2" size={16} />
-                Upwork
-              </span>
-            </Link>
-            
-            <Link 
-              href={personal.socialLinks.github}
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="relative hover-silver-border flex items-center justify-center px-5 py-2.5 md:py-3 bg-nav-gradient border border-[#333] text-white text-sm font-medium rounded-full hover:bg-[#222] transition duration-300 mb-3 md:mb-0 w-[calc(50%-0.375rem)] md:w-auto overflow-hidden"
-            >
-              <span className="silver-border absolute inset-0 rounded-full silver-gradient blur-sm"></span>
-              <span className="absolute inset-[1.5px] rounded-full bg-[#111] z-10"></span>
-              <span className="flex items-center gap-2 relative z-20">
-                <FaGithub className="mr-2" size={16} />
-                Github
-              </span>
-            </Link>
-            
-            <Link 
-              href={personal.socialLinks.linkedin}
-              target="_blank" 
-              rel="noopener noreferrer" 
-              className="relative hover-silver-border flex items-center justify-center px-5 py-2.5 md:py-3 bg-nav-gradient border border-[#333] text-white text-sm font-medium rounded-full hover:bg-[#222] transition duration-300 mb-3 md:mb-0 w-[calc(50%-0.375rem)] md:w-auto overflow-hidden"
-            >
-              <span className="silver-border absolute inset-0 rounded-full silver-gradient blur-sm"></span>
-              <span className="absolute inset-[1.5px] rounded-full bg-[#111] z-10"></span>
-              <span className="flex items-center gap-2 relative z-20">
-                <FaLinkedinIn className="mr-2" size={16} />
-                LinkedIn
+                <Image src="/icons/hireme.svg" alt="Resume" width={16} height={16} className="object-contain" />
+                View Resume
               </span>
             </Link>
           </div>
