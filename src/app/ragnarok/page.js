@@ -1,9 +1,7 @@
 import CaseStudyPage from "@/components/case/CaseStudyPage";
+import { caseStudyMetadata } from "@/data/caseStudies";
 
-export const metadata = {
-  title: "Remix Ragnarok Online — Case study | Ron Reciproco",
-  description: "Case study: a custom Ragnarok Online server with a full web control panel.",
-};
+export const metadata = caseStudyMetadata("ragnarok");
 
 export default function Page() {
   return <CaseStudyPage slug="ragnarok" />;

@@ -4,26 +4,28 @@ import ContactCta from "@/components/home/ContactCta";
 import { ArrowUpRight, Check } from "@/components/home/icons";
 
 export const metadata = {
-  title: "Services | Ron Reciproco",
-  description: "Shopify development, web development, UX/UI design and SEO for brands that want their store to sell more.",
+  title: "Services — Full-Stack, MERN & Shopify Development",
+  description:
+    "Full-stack MERN web apps, Shopify and Shopify Plus builds, UX/UI design and technical SEO — from a developer in the Philippines.",
+  alternates: { canonical: "/services/" },
 };
 
 const services = [
   {
-    title: "Shopify Development",
+    title: "Full-Stack Web Apps",
     chip: "bg-rr-accent",
+    glyph: "</>",
+    text: "MERN-stack apps built end to end — from the MongoDB schema and Node APIs to a React interface your users enjoy.",
+    includes: ["React & Remix front ends", "Node & Express REST APIs", "MongoDB & Firebase data", "Dashboards, CRMs & internal tools"],
+    proof: { label: "Remix CRM", href: "/crm/" },
+  },
+  {
+    title: "Shopify Development",
+    chip: "bg-[#B9A3FF]",
     glyph: "S",
     text: "Custom themes, Shopify Plus builds and the integrations behind them — built to convert and easy for your team to run.",
     includes: ["Custom Liquid themes", "Shopify Plus & checkout extensions", "App & API integrations", "Speed & performance tuning"],
     proof: { label: "Sunnies Studios", href: "/sunnies/" },
-  },
-  {
-    title: "Web Development",
-    chip: "bg-[#B9A3FF]",
-    glyph: "</>",
-    text: "Fast, scalable web apps and internal tools, from the front end to the API and database.",
-    includes: ["React & Remix front ends", "Node & Express APIs", "Firebase & MongoDB", "Dashboards & internal tools"],
-    proof: { label: "Remix CRM", href: "/crm/" },
   },
   {
     title: "UX/UI Design",
@@ -57,10 +59,10 @@ export default function ServicesPage() {
           SERVICES
         </p>
         <h1 className="max-w-[1100px] text-[clamp(48px,7vw,104px)] font-normal leading-[0.98] tracking-[-0.05em]">
-          Everything your store needs to <span className="text-rr-accent-text">sell</span>.
+          Full-stack development, from idea to <span className="text-rr-accent-text">launch</span>.
         </h1>
         <p className="max-w-[620px] text-lg text-rr-muted md:text-xl">
-          Front-end, back-end and design from one developer — fewer handoffs, faster launches and a store you can actually run.
+          Web apps, APIs and online stores from one developer — MERN for products, Shopify for commerce. Fewer handoffs, faster launches.
         </p>
         <div className="flex flex-wrap gap-3 pt-2">
           <a href="#contact" className="group inline-flex items-center gap-1.5">
@@ -129,7 +131,7 @@ export default function ServicesPage() {
         </ol>
       </section>
 
-      <ContactCta index="03" title="Let’s build something that sells." />
+      <ContactCta index="03" title="Let’s build what’s next." />
     </PageShell>
   );
 }

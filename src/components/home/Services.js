@@ -4,20 +4,20 @@ import SectionHeading from "./SectionHeading";
 import { ArrowUpRight } from "./icons";
 
 const services = [
-  { glyph: "S", chip: "bg-rr-accent", title: "Shopify Development", text: "Custom themes, Shopify Plus builds and app integrations." },
-  { glyph: "</>", chip: "bg-[#B9A3FF]", title: "Web Development", text: "React, Remix and Node apps that load fast and scale." },
+  { glyph: "</>", chip: "bg-rr-accent", title: "Full-Stack Web Apps", text: "MERN apps end to end: React front ends, Node & Express APIs, MongoDB." },
+  { glyph: "S", chip: "bg-[#B9A3FF]", title: "Shopify Development", text: "Custom themes, Shopify Plus builds and app integrations." },
   { glyph: "Ux", chip: "bg-[#7CC4FF]", title: "UX/UI Design", text: "Figma to production, with conversion in mind." },
   { glyph: "Se", chip: "bg-[#FFC56B]", title: "SEO Optimization", text: "Technical SEO and Core Web Vitals that rank." },
 ];
 
 export default function Services() {
-  const skills = ["Liquid", ...siteData.personal.profession.skillList];
+  const skills = siteData.personal.profession.skillList;
 
   return (
     <section id="services" className="flex scroll-mt-24 flex-col gap-11 border-t border-rr-line px-5 py-24 md:px-8 md:py-28">
       <SectionHeading index="03" label="SERVICES" title="What I do best.">
         <div className="flex max-w-[420px] flex-col items-start gap-3">
-          <p className="text-rr-muted">Front-end, back-end and design under one roof — so your store ships faster with fewer handoffs.</p>
+          <p className="text-rr-muted">Front-end, back-end and design under one roof — so your product ships faster with fewer handoffs.</p>
           <Link href="/services/" className="inline-flex min-h-11 items-center gap-2 font-medium hover:underline">
             All services <ArrowUpRight size={16} />
           </Link>

@@ -2,7 +2,7 @@ import Link from "next/link";
 import PageShell from "@/components/home/PageShell";
 import { ArrowUpRight } from "@/components/home/icons";
 
-export const metadata = { title: "Page not found | Ron Reciproco" };
+export const metadata = { title: "Page not found", robots: { index: false, follow: true }, alternates: { canonical: null } };
 
 export default function NotFound() {
   return (

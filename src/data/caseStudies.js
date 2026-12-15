@@ -7,6 +7,9 @@ export const caseStudies = {
     path: "/sunnies/",
     title: "Sunnies Studios",
     kind: "Shopify Plus Development",
+    seoTitle: "Sunnies Studios — Shopify Plus Development Case Study",
+    seoDescription:
+      "How I helped scale Sunnies Studios’ Shopify Plus store with a prescription ordering flow, AR virtual try-on, API integrations and a product customiser.",
     summary:
       "The largest eyewear brand in the Philippines, with 60+ stores nationwide. I helped scale its Shopify Plus platform with prescription ordering, virtual try-on and a product customiser.",
     overview:
@@ -74,6 +77,9 @@ export const caseStudies = {
     path: "/crm/",
     title: "Remix CRM",
     kind: "Full-stack Development",
+    seoTitle: "Remix CRM — Full-Stack CRM Web App Case Study",
+    seoDescription:
+      "How I built Remix CRM, a full-stack web app for managing clients, leads, teams and automated follow-ups, with PHP, Firebase and Tailwind CSS.",
     summary:
       "An internal CRM for managing clients, leads, teams and follow-ups — built to keep a growing agency organised.",
     overview:
@@ -122,6 +128,9 @@ export const caseStudies = {
     path: "/ragnarok/",
     title: "Remix Ragnarok Online",
     kind: "Game Development & Web Panel",
+    seoTitle: "Remix Ragnarok Online — Game Server & Web Panel Case Study",
+    seoDescription:
+      "A custom Ragnarok Online private server on rAthena (C++) with a PHP web control panel, Linux VPS hosting and end-to-end server management.",
     summary:
       "A custom private server for the classic MMORPG, with a full web control panel — the project that started my career in tech.",
     overview:
@@ -164,9 +173,27 @@ export const caseStudies = {
   },
 };
 
-export const caseStudyOrder = ["sunnies", "crm", "ragnarok"];
+export const caseStudyOrder = ["crm", "sunnies", "ragnarok"];
 
 export function nextCaseStudy(slug) {
   const i = caseStudyOrder.indexOf(slug);
   return caseStudies[caseStudyOrder[(i + 1) % caseStudyOrder.length]];
+}
+
+// Per-page metadata for a case study route.
+export function caseStudyMetadata(slug) {
+  const cs = caseStudies[slug];
+  return {
+    title: cs.seoTitle,
+    description: cs.seoDescription,
+    alternates: { canonical: cs.path },
+    openGraph: {
+      type: "article",
+      url: cs.path,
+      title: cs.seoTitle,
+      description: cs.seoDescription,
+      images: [{ url: cs.cover, alt: `${cs.title} preview` }],
+    },
+    twitter: { card: "summary_large_image", title: cs.seoTitle, description: cs.seoDescription, images: [cs.cover] },
+  };
 }

@@ -6,7 +6,7 @@ import { projects } from "@/data/projects";
 export default function Work() {
   return (
     <section id="work" className="scroll-mt-24 border-t border-rr-line px-5 py-24 md:px-8 md:py-28">
-      <SectionHeading index="02" label="SELECTED WORK" title="Stores I’ve shipped." />
+      <SectionHeading index="02" label="SELECTED WORK" title="Things I’ve built." />
 
       <div className="mt-11 grid grid-cols-[repeat(auto-fit,minmax(min(100%,460px),1fr))] gap-5">
         {projects.map((p, i) => {

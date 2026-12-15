@@ -28,10 +28,10 @@ export default function About() {
         ABOUT
       </p>
       <h2 className="max-w-[960px] text-[clamp(34px,4.4vw,60px)] font-normal leading-[1.08] tracking-[-0.035em]">
-        I don’t just build storefronts — I solve the problems behind every checkout.
+        I don’t just write code — I build the systems behind great products.
       </h2>
       <p className="max-w-[680px] font-mono text-[15px] leading-[1.7] text-rr-muted">
-        Your customers shouldn’t have to fight your store to buy from it. I build the themes, apps and integrations that remove friction, speed things up and make every visit feel effortless.
+        From the database to the interface, I build web apps, APIs and online stores that are fast, reliable and easy to grow — with MongoDB, Express, React and Node, plus Shopify for commerce.
       </p>
 
       <div className="mt-4 w-full max-w-[580px] rounded-2xl border border-rr-line bg-rr-card text-left">

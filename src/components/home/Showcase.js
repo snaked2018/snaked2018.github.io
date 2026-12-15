@@ -5,7 +5,7 @@ import Link from "next/link";
 import { projects } from "@/data/projects";
 import { ArrowUpRight } from "./icons";
 
-const FEATURED = ["Sunnies Studios", "Remix CRM", "Bliss Oral Care", "Lemon Jelly"];
+const FEATURED = ["Remix CRM", "Sunnies Studios", "Remix Ragnarok Online", "Bliss Oral Care"];
 const items = FEATURED.map((t) => projects.find((p) => p.title === t)).filter(Boolean);
 const DURATION = 5000;
 

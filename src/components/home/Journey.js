@@ -9,9 +9,9 @@ export default function Journey() {
     <section id="journey" className="flex scroll-mt-24 flex-wrap gap-12 border-t border-rr-line px-5 py-24 md:px-8 md:py-28">
       <div className="flex flex-[1_1_420px] flex-col gap-[18px]">
         <p className="font-mono text-xs tracking-[0.08em] text-rr-faint">(04) JOURNEY</p>
-        <h2 className="text-[clamp(40px,4vw,56px)] font-normal leading-[1.02] tracking-[-0.045em]">From game servers to Shopify Plus.</h2>
+        <h2 className="text-[clamp(40px,4vw,56px)] font-normal leading-[1.02] tracking-[-0.045em]">From game servers to full-stack.</h2>
         <p className="max-w-[380px] text-rr-muted">
-          {span} years of shipping — from hosting private game servers to scaling storefronts for national brands.
+          {span} years of shipping — from hosting private game servers to building web apps and stores for national brands.
         </p>
       </div>
 

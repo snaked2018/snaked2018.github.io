@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Ron Reciproco | Web Developer & UI Designer Portfolio",
-    "description": "Explore the professional portfolio of Ron Reciproco—showcasing web development, eCommerce solutions, and creative digital work for brands and businesses.",
-    "keywords": ["Ron Reciproco", "web developer", "digital designer", "portfolio", "eCommerce development", "Shopify expert", "WordPress developer", "Remix Digital"]
+    "title": "Ron Reciproco — Full-Stack Developer (MERN & Shopify)",
+    "description": "Full-stack developer in the Philippines building web apps with the MERN stack and custom Shopify stores for clients worldwide.",
+    "keywords": ["Ron Reciproco", "full stack developer", "MERN stack developer", "React developer", "Node.js developer", "Shopify developer", "Remix Digital"]
   },
   "personal": {
     "name": "Ron Reciproco",
@@ -15,17 +15,17 @@
       "subcopy": "In today’s competitive digital space, it pays to invest in someone who truly understands the industry. With years of experience in eCommerce to Fullstack development, I help businesses build high-performing websites and Shopify storefronts that convert and scale. As a certified Shopify developer, I don’t just build, I guide. I deliver tailored, strategic solutions that align with your goals, enhance customer experience, and drive real growth.",
       "skills": "These are the skills I’ve learned over the years covering both front-end and back-end development, eCommerce, and design tools I use to build modern websites and online stores.",
       "skillList": [
-        "React.js",
-        "Node.js",
-        "Shopify",
-        "Remix",
         "MongoDB",
         "Express.js",
-        "HTML5",
+        "React.js",
+        "Node.js",
+        "TypeScript",
+        "Remix",
+        "Shopify",
+        "Liquid",
         "PHP",
         "WordPress",
         "Git",
-        "TypeScript",
         "Figma"
       ]
     },
@@ -44,8 +44,8 @@
         "title": "Shopify Developer | Full-stack | Freelancer",
         "company": "--",
         "year": "2025",
-        "role": "Shopify Developer · Full-stack",
-        "summary": "Custom themes, feature integrations and performance work for client stores.",
+        "role": "Full-Stack & Shopify Developer",
+        "summary": "Web apps, APIs, custom Shopify themes and performance work for clients worldwide.",
         "description": "Worked on various client implementations, including custom Shopify theme development, feature integrations, and performance optimization to enhance user experience and drive conversions",
         "logo": "logo.png"
       },
