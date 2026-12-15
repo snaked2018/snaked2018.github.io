@@ -1,7 +1,7 @@
 import siteData from "@/data/siteData.json";
 import { ArrowUpRight } from "./icons";
 
-export default function ContactCta({ index = "05", title = "Got a store that should sell more?" }) {
+export default function ContactCta({ index = "05", title = "Have an idea worth building?" }) {
   const { personal } = siteData;
   return (
       <section id="contact" className="scroll-mt-24 p-3 md:p-5">

@@ -1,9 +1,7 @@
 import CaseStudyPage from "@/components/case/CaseStudyPage";
+import { caseStudyMetadata } from "@/data/caseStudies";
 
-export const metadata = {
-  title: "Remix CRM — Case study | Ron Reciproco",
-  description: "Case study: an internal CRM for clients, leads, teams and follow-ups.",
-};
+export const metadata = caseStudyMetadata("crm");
 
 export default function Page() {
   return <CaseStudyPage slug="crm" />;

@@ -65,7 +65,7 @@ export default function Hero() {
         <div className="absolute inset-x-6 bottom-6 flex flex-col gap-3.5 text-[#F4F4F2] md:inset-x-8 md:bottom-7">
           <p className="text-[40px] font-medium leading-none tracking-[-0.03em]">Hey, I’m Ron</p>
           <p className="max-w-[400px] text-base text-[#BDBDC2]">
-            I help brands sell more with fast, custom Shopify storefronts — built from the Philippines, shipped worldwide.
+            I build fast web apps and online stores with React, Node and Shopify — from the Philippines, for clients worldwide.
           </p>
           <div className="my-1.5 h-px bg-white/15" />
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
@@ -90,16 +90,18 @@ export default function Hero() {
           </div>
           <div>
             <p className="text-[17px] font-medium">{personal.name}</p>
-            <p className="text-[15px] text-rr-muted">Shopify &amp; Full-stack Developer</p>
+            <p className="text-[15px] text-rr-muted">Full-Stack Developer · MERN &amp; Shopify</p>
           </div>
         </div>
 
         <h1 className="text-[clamp(44px,6.2vw,92px)] font-normal leading-[1.02] tracking-[-0.045em]">
-          Building Shopify stores that{" "}
-          <span className="inline-block rounded-[0.5em] border border-rr-line bg-rr-card px-[0.22em] pb-[0.06em] font-medium text-rr-accent-text">
-            sell
-          </span>{" "}
-          and scale.
+          Full-stack developer building apps that{" "}
+          <span className="whitespace-nowrap">
+            <span className="inline-block rounded-[0.5em] border border-rr-line bg-rr-card px-[0.22em] pb-[0.06em] font-medium text-rr-accent-text">
+              scale
+            </span>
+            .
+          </span>
         </h1>
 
         <div className="flex flex-1 flex-wrap items-stretch gap-8">
@@ -110,7 +112,7 @@ export default function Hero() {
             </div>
             <div>
               <p className="text-[64px] font-normal leading-none tracking-[-0.05em]">60+</p>
-              <p className="text-[15px] text-rr-muted">Stores scaled on one platform</p>
+              <p className="text-[15px] text-rr-muted">Stores on one platform</p>
             </div>
           </div>
 
@@ -118,14 +120,14 @@ export default function Hero() {
           <div className="relative min-h-[380px] min-w-0 flex-[999_1_340px] overflow-hidden rounded-[22px] border border-rr-line bg-rr-card">
             <Showcase />
 
-            <svg width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Certified Shopify developer since 2018" className="pointer-events-none absolute right-[14px] top-[14px] h-[108px] w-[108px] sm:right-[18px] sm:top-[18px] sm:h-[150px] sm:w-[150px]">
+            <svg width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Full-stack developer: MERN and Shopify" className="pointer-events-none absolute right-[14px] top-[14px] h-[108px] w-[108px] sm:right-[18px] sm:top-[18px] sm:h-[150px] sm:w-[150px]">
               <defs>
                 <path id="rr-ring" d="M75,75 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0" />
               </defs>
               <circle cx="75" cy="75" r="72" className="fill-rr-ink" />
               <g className="rr-spin">
                 <text fontFamily="var(--font-geist-mono), monospace" fontSize="11.5" letterSpacing="2.6" className="fill-rr-surface">
-                  <textPath href="#rr-ring">CERTIFIED SHOPIFY DEV • SINCE 2018 •</textPath>
+                  <textPath href="#rr-ring">FULL-STACK DEV • MERN • SHOPIFY •</textPath>
                 </text>
               </g>
               <circle cx="75" cy="75" r="26" className="fill-rr-accent" />
