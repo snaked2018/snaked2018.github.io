@@ -44,6 +44,8 @@
         "title": "Shopify Developer | Full-stack | Freelancer",
         "company": "--",
         "year": "2025",
+        "role": "Shopify Developer · Full-stack",
+        "summary": "Custom themes, feature integrations and performance work for client stores.",
         "description": "Worked on various client implementations, including custom Shopify theme development, feature integrations, and performance optimization to enhance user experience and drive conversions",
         "logo": "logo.png"
       },
@@ -51,6 +53,8 @@
         "title": "Shopify Developer",
         "company": "Umbra Digital",
         "year": "2024",
+        "role": "Shopify Developer",
+        "summary": "Scaled a platform behind 60+ stores, with virtual try-on and prescription flows.",
         "description": "As a Shopify Developer at Umbra Digital, I played a key role in scaling their eCommerce platform to support over 60+ stores nationwide. My responsibilities included developing custom storefronts, integrating advanced features like virtual try-on and prescription workflows, and optimizing the site for high traffic and performance. I also collaborated with cross-functional teams to enhance user experience and streamline operations.",
         "logo": "/logos/umbradigital.png"
       },
@@ -58,6 +62,8 @@
         "title": "Frontend Developer",
         "company": "Lemon Jelly",
         "year": "2021",
+        "role": "Frontend Developer",
+        "summary": "Shopify Plus storefronts, advanced Liquid and JS, A/B tests and UX rollouts.",
         "description": "Worked full-time as a Frontend Developer for Lemon Jelly, a leading Shopify Plus store, where I focused on building custom storefronts and delivering seamless user experiences. My role involved developing advanced Liquid and JavaScript functionalities, optimizing performance across devices, and collaborating closely with design and marketing teams to bring brand vision and functionality together. I also contributed to ongoing UX improvements, A/B testing, and feature rollouts that enhanced the overall customer journey and conversion rates.",
         "logo": "/logos/lemonjelly.png"
       },
@@ -65,6 +71,8 @@
         "title": "Graphic Designer to Shopify Developer",
         "company": "PodVapes",
         "year": "2018",
+        "role": "Designer → Shopify Developer",
+        "summary": "From visual assets to Liquid and front-end engineering.",
         "description": "Back in 2018, I began applying the skills I developed while managing my own Ragnarok Online server to transition into web development. I started as a Graphic Designer, creating visual assets for PodVapes, and quickly moved into Shopify development, where I honed my expertise in Liquid, JavaScript, and front-end technologies.",
         "logo": "/logos/podvapes.png"
       },
@@ -72,6 +80,8 @@
         "title": "Pre-made Game Developer",
         "company": "rAthena",
         "year": "2010",
+        "role": "Game Server Developer",
+        "summary": "Ran a business building private Ragnarok Online servers, hosting and VPS.",
         "description": "I once started as a Pre-made Server Developer, specializing in building and managing private Ragnarok Online servers for various clients. This role was a turning point in my career—it opened the door to the technical world and equipped me with foundational skills that continue to guide my professional path today.\n\nOperating my own business, I was responsible for the full lifecycle of server development, including game updates, patch note releases, web hosting, domain setup, and VPS management.",
         "logo": "/logos/rathena.png"
       }
