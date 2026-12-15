@@ -1,31 +1,20 @@
-import Header from "@/components/Header";
-import HeroSection from "@/components/HeroSection";
-import LogoSlider from "@/components/LogoSlider";
-import AboutMeDraggable from "@/components/AboutMeDraggable";
-import Footer from "@/components/Footer";
-import ExperienceSection from "@/components/ExperienceSection";
-import SkillSection from "@/components/SkillSection";
-import WebAppProjects from "@/components/WebAppProjects";
-import ProjectSection from "@/components/ProjectSection";
-import ContactSection from "@/components/ContactSection";
-import CustomCursor from "@/components/CustomCursor";
+import PageShell from "@/components/home/PageShell";
+import Hero from "@/components/home/Hero";
+import About from "@/components/home/About";
+import Work from "@/components/home/Work";
+import Services from "@/components/home/Services";
+import Journey from "@/components/home/Journey";
+import ContactCta from "@/components/home/ContactCta";
 
 export default function Home() {
   return (
-    <div className="min-h-screen">
-      {/* <CustomCursor /> */}
-      <Header />
-      <main>
-        <HeroSection />
-        <LogoSlider />
-        <AboutMeDraggable />
-        <ExperienceSection />
-        {/* <SkillSection /> */}
-        <WebAppProjects />
-        <ProjectSection />
-        <ContactSection />
-      </main>
-      <Footer />
-    </div>
+    <PageShell>
+      <Hero />
+      <About />
+      <Work />
+      <Services />
+      <Journey />
+      <ContactCta />
+    </PageShell>
   );
 }

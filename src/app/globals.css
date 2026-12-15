@@ -216,3 +216,93 @@ html {
   scroll-behavior: smooth;
   transition: scroll 0.5s cubic-bezier(0.645, 0.045, 0.355, 1);
 }
+/* ───────────── Redesign tokens: "Signal Green on Ink" ───────────── */
+:root,
+[data-theme="dark"] {
+  --rr-bg: #050505;
+  --rr-surface: #0d0d0f;
+  --rr-card: #151518;
+  --rr-line: #25252a;
+  --rr-line-strong: #3a3a40;
+  --rr-ink: #f4f4f2;
+  --rr-muted: #a6a6ac;
+  --rr-faint: #8a8a91;
+  --rr-accent: #3be37f;
+  --rr-accent-text: #3be37f;
+  --rr-on-accent: #04130a;
+  --rr-violet: #9b7bff;
+  --rr-shadow: rgba(0, 0, 0, 0.55);
+  --rr-logo-filter: brightness(0) invert(1);
+}
+
+[data-theme="light"] {
+  --rr-bg: #e7e7e3;
+  --rr-surface: #f7f7f4;
+  --rr-card: #ffffff;
+  --rr-line: #e1e1dc;
+  --rr-line-strong: #cacac4;
+  --rr-ink: #0b0b0c;
+  --rr-muted: #55555b;
+  --rr-faint: #6a6a70;
+  --rr-accent: #3be37f;
+  --rr-accent-text: #0b7a3b;
+  --rr-on-accent: #04130a;
+  --rr-violet: #6d4aff;
+  --rr-shadow: rgba(20, 20, 20, 0.12);
+  --rr-logo-filter: brightness(0);
+}
+
+@theme inline {
+  --color-rr-bg: var(--rr-bg);
+  --color-rr-surface: var(--rr-surface);
+  --color-rr-card: var(--rr-card);
+  --color-rr-line: var(--rr-line);
+  --color-rr-line-strong: var(--rr-line-strong);
+  --color-rr-ink: var(--rr-ink);
+  --color-rr-muted: var(--rr-muted);
+  --color-rr-faint: var(--rr-faint);
+  --color-rr-accent: var(--rr-accent);
+  --color-rr-accent-text: var(--rr-accent-text);
+  --color-rr-on-accent: var(--rr-on-accent);
+  --color-rr-violet: var(--rr-violet);
+  --font-display: var(--font-geist), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+.rr {
+  font-family: var(--font-display);
+  color-scheme: dark;
+}
+[data-theme="light"] .rr {
+  color-scheme: light;
+}
+
+/* Show the icon for the theme you'd switch TO */
+[data-theme="dark"] .rr-when-light,
+[data-theme="light"] .rr-when-dark {
+  display: none;
+}
+
+.rr-logo {
+  filter: var(--rr-logo-filter);
+  opacity: 0.55;
+  transition: opacity 0.2s;
+}
+.rr-logo:hover {
+  opacity: 0.9;
+}
+
+.rr-spin {
+  transform-origin: 75px 75px;
+  animation: rr-spin 18s linear infinite;
+}
+@keyframes rr-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rr-spin {
+    animation: none;
+  }
+}
