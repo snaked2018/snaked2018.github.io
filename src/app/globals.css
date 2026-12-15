@@ -306,3 +306,14 @@ html {
     animation: none;
   }
 }
+
+/* Hero showcase progress bar */
+.rr-progress {
+  width: 0;
+  animation: rr-progress linear forwards;
+}
+@keyframes rr-progress {
+  to {
+    width: 100%;
+  }
+}

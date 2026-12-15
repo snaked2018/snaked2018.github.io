@@ -1,7 +1,8 @@
 import Image from "next/image";
 import siteData from "@/data/siteData.json";
 import { RESUME_URL } from "./SiteNav";
-import { ArrowUpRight, LinkedIn, Code, Briefcase, Download, Globe, Check } from "./icons";
+import Showcase from "./Showcase";
+import { ArrowUpRight, LinkedIn, Code, Briefcase, Download, Globe } from "./icons";
 
 const brands = [
   { src: "/logos/sunnies-studios.png", alt: "Sunnies Studios", h: "h-[14px]" },
@@ -26,16 +27,20 @@ export default function Hero() {
   return (
     <section id="home" className="flex flex-wrap gap-5 p-3 md:p-5">
       {/* Portrait card */}
-      <div className="relative min-h-[560px] min-w-0 flex-[1_1_360px] overflow-hidden rounded-[22px] border border-rr-line bg-[#141416] md:min-h-[660px]">
-        <Image
-          src="/New.png"
-          alt={`${personal.name} portrait`}
-          fill
-          priority
-          sizes="(min-width: 1024px) 420px, 100vw"
-          className="object-cover object-[50%_20%] grayscale-[35%]"
-        />
-        <div className="absolute inset-x-0 bottom-0 h-[62%] bg-gradient-to-t from-[rgba(10,10,11,0.97)] from-30% to-transparent" />
+      <div className="relative min-h-[560px] min-w-0 flex-[1_1_400px] overflow-hidden rounded-[22px] border border-rr-line bg-[#131313] md:min-h-[660px]">
+        {/* Whole photo, framed head-and-shoulders; its background (#131313) matches the card */}
+        <div className="absolute inset-x-0 top-0 aspect-[4/5]">
+          <Image
+            src="/New.png"
+            alt={`${personal.name} portrait`}
+            fill
+            priority
+            sizes="(min-width: 1024px) 440px, 100vw"
+            className="object-cover object-[50%_15%] grayscale-[35%]"
+          />
+          <div className="absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#131313] to-transparent" />
+        </div>
+        <div className="absolute inset-x-0 bottom-0 h-[52%] bg-gradient-to-t from-[#131313] from-45% to-transparent" />
 
         <div className="absolute right-5 top-5 flex flex-col gap-2.5">
           {socials.map(({ label, href, Icon }) => (
@@ -109,33 +114,11 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Storefront illustration */}
-          <div aria-hidden="true" className="relative min-h-[400px] min-w-0 flex-[999_1_340px] overflow-hidden rounded-[22px] border border-rr-line bg-rr-card">
-            <div className="absolute left-9 top-11 w-[54%] min-w-[220px] -rotate-[4deg] overflow-hidden rounded-2xl border border-rr-line bg-rr-surface shadow-[0_30px_60px_var(--rr-shadow)]">
-              <div className="flex gap-1.5 border-b border-rr-line px-3 py-2.5">
-                <span className="h-2 w-2 rounded-full bg-rr-line" />
-                <span className="h-2 w-2 rounded-full bg-rr-line" />
-                <span className="h-2 w-2 rounded-full bg-rr-line" />
-              </div>
-              <div className="grid grid-cols-2 gap-2.5 p-3.5">
-                <div className="aspect-square rounded-[10px] bg-rr-accent" />
-                <div className="aspect-square rounded-[10px] bg-rr-violet" />
-                <div className="h-2 rounded bg-rr-line" />
-                <div className="h-2 rounded bg-rr-line" />
-              </div>
-              <div className="mx-3.5 mb-3.5 rounded-[10px] bg-rr-ink py-2.5 text-center font-mono text-[11px] tracking-[0.06em] text-rr-surface">
-                ADD TO CART
-              </div>
-            </div>
+          {/* Featured work showcase */}
+          <div className="relative min-h-[380px] min-w-0 flex-[999_1_340px] overflow-hidden rounded-[22px] border border-rr-line bg-rr-card">
+            <Showcase />
 
-            <div className="absolute bottom-7 right-6 flex items-center gap-2.5 rounded-full border border-rr-line bg-rr-surface py-2.5 pl-2.5 pr-4 text-sm font-medium shadow-[0_16px_40px_var(--rr-shadow)]">
-              <span className="flex h-7 w-7 items-center justify-center rounded-full bg-rr-accent text-rr-on-accent">
-                <Check />
-              </span>
-              Checkout complete
-            </div>
-
-            <svg width="150" height="150" viewBox="0 0 150 150" className="absolute right-[14px] top-[14px] h-[108px] w-[108px] sm:right-[18px] sm:top-[18px] sm:h-[150px] sm:w-[150px]">
+            <svg width="150" height="150" viewBox="0 0 150 150" role="img" aria-label="Certified Shopify developer since 2018" className="pointer-events-none absolute right-[14px] top-[14px] h-[108px] w-[108px] sm:right-[18px] sm:top-[18px] sm:h-[150px] sm:w-[150px]">
               <defs>
                 <path id="rr-ring" d="M75,75 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0" />
               </defs>
@@ -155,7 +138,7 @@ export default function Hero() {
           <p className="flex items-center gap-2.5 text-sm text-rr-muted">
             <Globe /> Brands I’ve built for (2018–{String(new Date().getFullYear()).slice(2)})
           </p>
-          <ul className="flex flex-wrap items-center gap-x-10 gap-y-5">
+          <ul className="flex flex-wrap items-center gap-x-8 gap-y-5">
             {brands.map((b) => (
               <li key={b.alt}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
